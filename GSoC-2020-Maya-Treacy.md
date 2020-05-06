@@ -13,8 +13,8 @@ I will be working on backend and frontend of Bridge-In-Tech application. My ment
 | Wednesday | 08:00AM - 04:00PM | Scrum Check-In (03:00PM) | Zulip |
 | Thursday | 08:00AM - 04:00PM | ---- | Zulip |
 | Friday | 08:00AM - 04:00PM | GSoC Happy Hour (11:00PM), Scrum Check-In (03:00PM)| Zulip, Zoom | 
-| Saturday | 08:00AM - 04:00PM | 1:1 with Isabel(08:00PM) | Zulip, Hangout |
-| Sunday | 08:00AM - 04:00PM | Team Meeting (11:00PM) | Zulip, Hangout |
+| Saturday | 08:00AM - 04:00PM | 1:1 with Isabel (08:00PM) | Zulip, Hangout |
+| Sunday | 08:00AM - 04:00PM | 2:1 Meeting with Foong and Ramit (11:00PM) | Zulip, Hangout |
 
 
 ## Short Bio
@@ -28,8 +28,37 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 
 
-_(The next section is going to be updated weekly)_
+**_(The next section is going to be updated weekly)_**
+## Weekly Status Report for Week X
 
+#### What have you accomplished this week (list specific items accomplished)?
+1. Started Wiki student profile page for anitab-org/bridge-in-tech-backend
+2. Started Wiki sidebar for anitab-org/bridge-in-tech-backend
+3. Created and shared link to [Intro to Google Summer of Code 2020 with AnitaB.org Open Source](https://medium.com/@mtreacy002/intro-to-google-summer-of-code-2020-with-anitab-org-open-source-d89dd5b32b5d?sk=24531569d7757f865ddf11f2a11599e3)
+4. Reflected on the initial proposal. Noted some potential changes to the proposal in the Technical Discussions - WIP doc
+5. 1:1 with Isabel on Thursday, May 6th
+
+#### What issues or roadblocks have you encountered this week?
+tba
+
+#### Have they been resolved, and if so, how?
+tba
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+tba
+
+#### Is further assistance necessary to resolve existing issues?
+tba
+
+#### What do you plan to accomplish next week?
+tba
+
+#### How does your progress compare to your project schedule?
+tba
+
+#### Blog post for Week 1: (tba)
+---------------
+## **_Weekly Report Templates_**
 ## Weekly Status Report for Week X
 
 #### What have you accomplished this week (list specific items accomplished)?
