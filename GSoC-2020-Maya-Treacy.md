@@ -36,7 +36,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 2. Started Wiki sidebar for anitab-org/bridge-in-tech-backend
 3. Created and shared link to [Intro to Google Summer of Code 2020 with AnitaB.org Open Source](https://medium.com/@mtreacy002/intro-to-google-summer-of-code-2020-with-anitab-org-open-source-d89dd5b32b5d?sk=24531569d7757f865ddf11f2a11599e3)
 4. Reflected on the initial proposal. Noted some potential changes to the proposal in the Technical Discussions - WIP doc
-5. 1:1 with Isabel on Thursday, May 6th
+5. 1:1 with Isabel on Thursday, May 7th AEST
 
 #### What issues or roadblocks have you encountered this week?
 tba
