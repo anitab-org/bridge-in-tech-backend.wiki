@@ -2,6 +2,7 @@
 
 I will be working on backend and frontend of Bridge-In-Tech application. My mentors are [Foong Min Wong](https://github.com/foongminwong), [Ramit Sawhney](https://github.com/ramitsawhney27) and [Isabel Costa](https://github.com/isabelcosta). Isabel is also the project manager of this project.
 
+
 ## Work Hours
 
 
@@ -20,14 +21,19 @@ I will be working on backend and frontend of Bridge-In-Tech application. My ment
 | Sunday | 12:00AM - 01:00AM || Zulip |
 | Sunday | 06:00AM - 11:59PM || Zulip |
 
+
 ## Short Bio
 
 I'm a final year student of Master of Information Technology at Monash University, Melbourne, Australia. I'm a newcomer to the IT field with previous experiences in Accounting and Teaching fields. My interests are on Web and mobile applications as well as Internet of things. My hobby is listening to music, watching action movies and recently found a new hobby: contributing to open source projects ;).
+
 
 ## Profile links
 
 [Gmail](https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&source=mailto&to=mtreacy002@gmail.com) | [GSoC Blog]() | [Github](https://github.com/mtreacy002) | [LinkedIn](https://www.linkedin.com/in/maya-treacy-02a19374/) | [My Resume](https://mtreacy002.gitlab.io/myresume/) | [GSoC2020 Proposal Link](https://drive.google.com/open?id=12ITsVJ3maqBDJNtLwh7yUYHXeIQtdvheGNxbYDHEbSI) 
 
+
+
+_(The next section is going to be updated weekly)_
 
 ## Weekly Status Report for Week X
 
@@ -45,5 +51,5 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 #### How does your progress compare to your project schedule?
 
-#### Blog post for Week 1: tba
+#### Blog post for Week 1: (tba)
 
