@@ -5,7 +5,7 @@ I will be working on backend and frontend of Bridge-In-Tech application. My ment
 ## Work Hours
 
 
-| Days | Hours (AEST = UTC+10) | Meeting | Tool |
+| Days | Hours (AEST = UTC+10) | Meetings | Tools |
 | ---- | ----------------------- | ------- | ---- |
 | Monday | 6:00AM - 11:59PM | Weekly Team Meeting (tba) | Zulip, Zoom | 
 | Tuesday | 12:00AM - 01:00AM | Scrum Check-in (12:00AM) | Zulip |
@@ -45,5 +45,5 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 #### How does your progress compare to your project schedule?
 
-#### Blog post for Week 1:
+#### Blog post for Week 1: tba
 
