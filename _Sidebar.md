@@ -2,7 +2,7 @@
 
 ##### Documentation
 * Development
-  * Technical Decision
+  * [Technical Decisions - WIP](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit#heading=h.gfxf99xhgujm)
   * [Weekly Progress Updates](https://docs.google.com/document/d/1GFeYF7LQV7gG0Cu0lE6Yuit0FVhuUxV-B6c1jBxbro8/edit#heading=h.urum71w6ib58)
 * Initial docs
   * Backend documentation
