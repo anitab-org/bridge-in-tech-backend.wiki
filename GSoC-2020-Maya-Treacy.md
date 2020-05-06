@@ -24,7 +24,7 @@ I will be working on backend and frontend of Bridge-In-Tech application. My ment
 
 ## Short Bio
 
-I'm a final year student of Master of Information Technology at Monash University, Melbourne, Australia. I'm a newcomer to the IT field with previous experiences in Accounting and Teaching fields. My interests are on Web and mobile applications as well as Internet of things. My hobby is listening to music, watching action movies and recently found a new hobby: contributing to open source projects ;).
+I'm a final year student of Master of Information Technology at Monash University, Melbourne, Australia. I'm a newcomer to the IT field with previous experiences in Accounting and Teaching fields. My interests are on Web and mobile applications as well as Internet of things. My hobbies are listening to music, watching action movies and recently found a new hobby: contributing to open source projects ;).
 
 
 ## Profile links
