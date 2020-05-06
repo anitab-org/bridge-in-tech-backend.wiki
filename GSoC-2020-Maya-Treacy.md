@@ -29,7 +29,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 ## Profile links
 
-[Gmail](https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&source=mailto&to=mtreacy002@gmail.com) | [Intro to GSoC - A Medium Blog](https://medium.com/@mtreacy002/intro-to-google-summer-of-code-2020-with-anitab-org-open-source-d89dd5b32b5d?sk=24531569d7757f865ddf11f2a11599e3) | [Github](https://github.com/mtreacy002) | [LinkedIn](https://www.linkedin.com/in/maya-treacy-02a19374/) | [My Resume](https://mtreacy002.gitlab.io/myresume/) | [GSoC2020 Proposal Link]() 
+[Gmail](https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&source=mailto&to=mtreacy002@gmail.com) | [Intro to GSoC - A Medium Blog](https://medium.com/@mtreacy002/intro-to-google-summer-of-code-2020-with-anitab-org-open-source-d89dd5b32b5d?sk=24531569d7757f865ddf11f2a11599e3) | [Github](https://github.com/mtreacy002) | [LinkedIn](https://www.linkedin.com/in/maya-treacy-02a19374/) | [My Resume](https://mtreacy002.gitlab.io/myresume/) | [GSoC2020 Proposal Link](https://docs.google.com/document/d/1ZZCOoWdn2yb6N3qrrgK0SRDQPcx2Pp7kz3yDXDRSHUs/edit) 
 
 
 
