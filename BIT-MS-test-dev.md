@@ -48,9 +48,10 @@ You should see the local_data and when you expand the arrow, you should see the 
 <img width="177" alt="Screen Shot 2020-05-07 at 7 40 56 pm" src="https://user-images.githubusercontent.com/29667122/81332474-7c450f80-90e6-11ea-9397-ccb0552f85e9.png">
 
 By default, public schema will be accessible to PUBLIC and postgres users. We need to make sure bitschema and local_data also have the same permission settings.
-To do this, go to `Properties' (top navbar) > `Edit` (top right) and adjust the settings under the `Security` tab to look like the screenshots below.
+To do this, right click on `local_data` on the left sidebar, go to `Properties' (top navbar) > `Edit` (top right) and adjust the settings under the `Security` tab to look like the screenshots below. Do the same with `bitschema`.
 
-<img width="620" alt="Screen Shot 2020-05-07 at 7 47 39 pm" src="https://user-images.githubusercontent.com/29667122/81280775-52ff9180-909c-11ea-8b66-3f07c2101079.png">
+<img width="620" alt="Screen Shot 2020-05-07 at 7 47 39 pm" src="https://user-images.githubusercontent.com/29667122/81332957-2f156d80-90e7-11ea-9e15-53a607542388.png">
+
 
 Note: If you happened to create the local_data under your username instead of `postgres`, don't worry, don't change anything else, just add `PUBLIC` access on top of the existing one.
 
