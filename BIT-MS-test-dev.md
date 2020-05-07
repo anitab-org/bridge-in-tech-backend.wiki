@@ -14,7 +14,12 @@ Before you start, you need to have the following installed:
 
 If you have these already installed, you are ready to start.
 
-## 1st, Create a new virtual environment 
+## 1st, Clone the BIT MS-test-dev 
+1. Go to the following repository [https://github.com/mtreacy002/mentorship-backend/tree/test-dev](https://github.com/mtreacy002/mentorship-backend/tree/test-dev) and clone it.
+2. Open the project and checkout to `test-dev` branch.
+
+
+## 2nd, Create a new virtual environment 
 
 1. Create a new virtual environment: `virtualenv venv --python=python3`. Note: Do not use the same virtual environment for Mentorship System and BIT MS-test-dev.
 2. Activate the virtual environment: `source ./venv/bin/activate`
@@ -23,7 +28,7 @@ If you have these already installed, you are ready to start.
 
 Install all dependencies in the `requirements.txt` file: `pip install -r requirements.txt`
 
-## 2nd, Create database
+## 3rd, Create the main database
 
 1. Run postgresql shell command: `psql`. 
 2. Create database, name it "local_data": `create DATABASE local_data;`
@@ -40,14 +45,14 @@ You should see 2 schemas, public and bitschema.
 
 You can now closed the psql shell by typing `\q` and hit `enter`.
 
-## 3rd, Open **pgAdmin4**
+## 4th, Open **pgAdmin4**
 
 * ### Set local_data permissions
 You should see the local_data and when you expand the arrow, you should see the 2 schemas.
 
 <img width="177" alt="Screen Shot 2020-05-07 at 7 40 56 pm" src="https://user-images.githubusercontent.com/29667122/81332474-7c450f80-90e6-11ea-9397-ccb0552f85e9.png">
 
-By default, public schema will be accessible to PUBLIC and postgres users. We need to make sure `bitschema` and `local_data` also have the same permission settings.
+By default, `public` schema will be accessible to `PUBLIC` and `postgres` users. We need to make sure `bitschema` and `local_data` also have the same permission settings.
 To do this, click on `local_data` on the left sidebar, go to `Properties' (top navbar) > `Edit` (top right) and adjust the settings under the `Security` tab to look like the screenshots below. Do the same with `bitschema`.
 
 <img width="620" alt="Screen Shot 2020-05-07 at 7 47 39 pm" src="https://user-images.githubusercontent.com/29667122/81332957-2f156d80-90e7-11ea-9e15-53a607542388.png">
@@ -55,10 +60,10 @@ To do this, click on `local_data` on the left sidebar, go to `Properties' (top n
 
 Note: If you happened to create the `local_data` under your username instead of `postgres`, don't worry, don't change anything else, just add `PUBLIC` access on top of the existing one.
 
-### Set local_data_test
-To set up test database, do the same steps as creating `local_data` above, but change the name to `local_data_test` instead. Don't forget to also create `bitschema` as well as [2 other required schemas for PostgreSQL tests](https://github.com/sqlalchemy/sqlalchemy/blob/master/README.unittests.rst): **test_schema** and **test_schema_2**. Remember to change the permission settings to include `PUBLIC` in all added schemas.
+### Create and set local_data_test
+To set up test database, do the same steps as creating `local_data` above (see `3rd` step), but change the name to `local_data_test` instead. Don't forget to also create `bitschema` as well as [2 other required schemas for PostgreSQL tests](https://github.com/sqlalchemy/sqlalchemy/blob/master/README.unittests.rst): **test_schema** and **test_schema_2**. Remember to change the permission settings to include `PUBLIC` in all added schemas.
 
-Now we are ready to create the database using Flask-Migrate.
+Now we are ready to create the tables using Flask-Migrate.
 
 ## 4th, Set up migration script
 1. Go to your project folder and look for the `migrations` folder. 
