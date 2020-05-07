@@ -9,7 +9,7 @@ The difference from BIT to the Mentorship System backend is that BIT MS-test-dev
 The following instructions are made under the assumption that you have already contributed to or at least familiar with the Mentorship System backend.
 
 Before you start, you need to have the following installed:
-- [PostgreSQL database](https://www.postgresql.org/download/)
+- [PostgreSQL database](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 - [pgAdmin4](https://www.pgadmin.org)
 
 If this is already installed, you are ready to start.
