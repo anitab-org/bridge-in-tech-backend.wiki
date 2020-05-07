@@ -25,7 +25,7 @@ Install all the dependencies in `requirements.txt` file: `pip install -r require
 
 ## 2nd, Create database
 
-1. Run postgresql shell: `psql`. 
+1. Run postgresql shell command: `psql`. 
 2. Create database, name it "local_data": `create DATABASE local_data`
 3. If you are not currently connected as `postgres`, run the following to connect to the database you've just created as the user `postgres`.
 
