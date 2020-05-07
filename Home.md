@@ -21,9 +21,9 @@ In order to engage with the community, you can sign up on [AnitaB.org Open Sourc
 
 A primary goal of Systers is to be inclusive of the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
 
-See the full [Code of Conduct]() and the [Reporting Guidelines]().
+See the full [Code of Conduct](http://systers.io/code-of-conduct) and the [Reporting Guidelines](http://systers.io/reporting-guidelines).
 
 
 # Contact
 
-You can reach us at [AnitaB.org Open Source Zulip](). This project is discussed on the [#bridge-in-tech]() stream.
+You can reach us at [AnitaB.org Open Source Zulip](). This project is discussed on the [#bridge-in-tech](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech) stream.
