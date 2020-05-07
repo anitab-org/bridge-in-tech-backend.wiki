@@ -60,7 +60,43 @@ To set up test database, do the same steps as creating `local_data` above, but c
 Now we are ready to create the database using Flask-Migrate.
 
 ## 4th, Set up migration script
+1. Go to you project folder and look for the `migrations` folder. 
+<img width="336" alt="Screen Shot 2020-05-07 at 9 24 07 pm" src="https://user-images.githubusercontent.com/29667122/81289099-2a31c900-90a9-11ea-8b9d-4e23155547c0.png">
 
---- (tbc)
+2. Copy and paste the folder (and its content) to the desktop.
+3. Delete the original folder inside your project directory.
+4. Run: `flask db init`. This should create a new `migrations` folder inside your project directory.
+5. Replace the files in the new create folder called `alembic.ini`, `env.py`, and `script.py.mako` with the same file names from inside the `migrations` folder you placed on your desktop before.
+6. Run: `flask db migrate -m `initial migration`. This will create an Alembic migration script under `versions` folder.
+7. Open the migration script that newly created as well as the same file that has `......initial_migration.py` from the desktop `migrations` folder.
+8. Except on the version informations, make the following changes to the new migration script inside the project folder:
+   - copy paste lines 10 and 11 from the old file (on desktop) to the new one.
+<img width="685" alt="Screen Shot 2020-05-07 at 9 25 56 pm" src="https://user-images.githubusercontent.com/29667122/81289242-6a914700-90a9-11ea-8360-bfe69d0ba10b.png">
+
+   - change schema name (both on upgrade and downgrade) the auto-generate file will have 'bitschema' on all tables. Change to public on relevant tables (for example, it `tasks-list` should have `public` as schema name) 
+<img width="663" alt="Screen Shot 2020-05-07 at 9 28 24 pm" src="https://user-images.githubusercontent.com/29667122/81289628-12a71000-90aa-11ea-882e-e9e74a72fe2b.png">
+<img width="650" alt="Screen Shot 2020-05-07 at 9 41 26 pm" src="https://user-images.githubusercontent.com/29667122/81290554-9dd4d580-90ab-11ea-9108-ed540f25aa6e.png">
+
+   - Add **public.** as schema name for `ForeignKeyConstraints` within tables of `public` schema
+(for example, in `companies` table, instead of [users.id] you should have [public.users.id]
+<img width="752" alt="Screen Shot 2020-05-07 at 9 32 05 pm" src="https://user-images.githubusercontent.com/29667122/81289735-3d916400-90aa-11ea-9343-1c7378120261.png">
+
+   - remove path reference on custom data type (JsonCustomType and ArrayOfEnum)) inside `tasks_list` and `program` tables to the followings
+     for `tasks_list` table:
+<img width="568" alt="Screen Shot 2020-05-07 at 9 35 46 pm" src="https://user-images.githubusercontent.com/29667122/81290232-0bcccd00-90ab-11ea-9fb5-dc50589e880b.png">
+
+     for `program` table:
+<img width="692" alt="Screen Shot 2020-05-07 at 9 37 36 pm" src="https://user-images.githubusercontent.com/29667122/81290357-46366a00-90ab-11ea-98d8-80ae7a01b656.png">
+
+9. Do final check by comparing the old file vs new file of migration scripts.
+10. Once done, run: `flask db upgrade`. This will create the tables inside your database.
+
+Note: The steps above are only creating the local_data, not the local_data_test. The local_data_test will be created and populated by running the test cases.
+
+Important!!
+At the moment the test cases haven been modified completely, so running the tests will likely to result in a failure. However, a successful set up should allow you to run `python run.py` successfully and open the Swagger UI.
+
+
+Happy hacking 👌
 
 
