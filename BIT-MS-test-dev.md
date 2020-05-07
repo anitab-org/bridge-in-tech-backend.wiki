@@ -56,7 +56,7 @@ To do this, click on `local_data` on the left sidebar, go to `Properties' (top n
 Note: If you happened to create the `local_data` under your username instead of `postgres`, don't worry, don't change anything else, just add `PUBLIC` access on top of the existing one.
 
 ### Set local_data_test
-To set up test database, do the same steps as creating `local_data` above, but change the name to `local_data_test` instead. Don't forget to also create `bitschema` as well as [2 other required schemas for PostgreSQL tests](https://github.com/sqlalchemy/sqlalchemy/blob/master/README.unittests.rst): **test_schema** and **test_schema_2**. Remember to add the permission settings to include `PUBLIC` in all added schemas.
+To set up test database, do the same steps as creating `local_data` above, but change the name to `local_data_test` instead. Don't forget to also create `bitschema` as well as [2 other required schemas for PostgreSQL tests](https://github.com/sqlalchemy/sqlalchemy/blob/master/README.unittests.rst): **test_schema** and **test_schema_2**. Remember to change the permission settings to include `PUBLIC` in all added schemas.
 
 Now we are ready to create the database using Flask-Migrate.
 
