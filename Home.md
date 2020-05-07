@@ -1,1 +1,29 @@
 Welcome to the bridge-in-tech-backend wiki!
+
+
+# About
+
+Bridge-In-Tech is an application that extends the existing [AnitaB.org Mentorship System](https://github.com/anitab-org/mentorship-backend/wiki) by involving the industry players or companies to collaborate with the mentors and mentees on the mentoring programs. Through Bridge-In-Tech, a company can offer a mentorship program to a mentor and a mentee that is customised to meet the needed skills set within its organisation while providing a safety and supportive environment for these mentor/mentee to work in. This repository is the backend of the system.
+
+This project was proposed as [an original project of Google Summer of Code 2020](https://summerofcode.withgoogle.com/organizations/4752039663370240/), by [Maya Treacy](https://github.com/mtreacy002). Maya is going to be mentored by [Ramit Sawhney](https://github.com/ramitsawhney27), [Foong Min Wong](https://github.com/foongminwong) and [Isabel Costa](https://github.com/isabelcosta). Isabel also will have a double role as the project manager. You can see Maya's [proposal here](https://docs.google.com/document/d/1ZZCOoWdn2yb6N3qrrgK0SRDQPcx2Pp7kz3yDXDRSHUs/edit#heading=h.h1xuf6xi92mt).
+
+The frontend of this application will be an Android mobile application. The link to the repository can be found [here](https://github.com/anitab-org/bridge-in-tech-android).
+
+# AnitaB.org Open Source
+
+AnitaB.org is an international community for all women involved in the technical aspects of computing. We welcome the participation of women technologists of all ages and at any stage of their studies or careers.
+
+We engage our community by contributing to open source, collaborating with the global community, and learning/enhancing our coding skills. We are committed to providing a safe, positive online community for our many volunteers that offer their skills, time, and commitment to our projects.
+
+In order to engage with the community, you can sign up on [AnitaB.org Open Source Zulip](https://anitab-org.zulipchat.com/)
+
+# Code of Conduct
+
+A primary goal of Systers is to be inclusive of the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
+
+See the full [Code of Conduct]() and the [Reporting Guidelines]().
+
+
+# Contact
+
+You can reach us at [AnitaB.org Open Source Zulip](). This project is discussed on the [#bridge-in-tech]() stream.
