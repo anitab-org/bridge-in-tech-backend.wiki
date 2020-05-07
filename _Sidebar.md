@@ -2,7 +2,7 @@
 
 ##### Documentation
 * Development
-  * BIT MS-test-dev
+  * [BIT MS-test-dev](https://github.com/anitab-org/bridge-in-tech-backend/wiki/BIT-MS-test-dev)
 * Initial docs
   * Backend documentation
   * Frontend documentation
