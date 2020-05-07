@@ -65,7 +65,7 @@ To set up test database, do the same steps as creating `local_data` above (see `
 
 Now we are ready to create the tables using Flask-Migrate.
 
-## 4th, Set up migration script
+## 5th, Set up migration script
 1. Go to your project folder and look for the `migrations` folder. 
 <img width="336" alt="Screen Shot 2020-05-07 at 9 24 07 pm" src="https://user-images.githubusercontent.com/29667122/81289099-2a31c900-90a9-11ea-8b9d-4e23155547c0.png">
 
