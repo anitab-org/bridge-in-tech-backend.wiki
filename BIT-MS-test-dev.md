@@ -26,12 +26,12 @@ Install all the dependencies in `requirements.txt` file: `pip install -r require
 ## 2nd, Create database
 
 1. Run postgresql shell command: `psql`. 
-2. Create database, name it "local_data": `create DATABASE local_data`
-3. If you are not currently connected as `postgres`, run the following to connect to the database you've just created as the user `postgres`.
+2. Create database, name it "local_data": `create DATABASE local_data;`
+3. If you are not currently connected as `postgres`, run the following to connect to the database you've just created as the superuser `postgres`.
 
 <img width="590" alt="Screen Shot 2020-05-07 at 7 10 46 pm" src="https://user-images.githubusercontent.com/29667122/81277152-5c3a2f80-9097-11ea-99dd-ef40d3c66820.png">
 
-4. Create the BIT schema: `create schema bitschema`
+4. Create the BIT schema: `create schema bitschema;`
 5. Confirm to check the new schema has been added. 
 
 You should see 2 schemas, public and bitschema.
