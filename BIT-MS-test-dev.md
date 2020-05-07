@@ -71,33 +71,43 @@ Now we are ready to create the database using Flask-Migrate.
 6. Run: `flask db migrate -m 'initial migration'`. This will create an Alembic migration script under `versions` folder.
 7. Open the migration script that newly created as well as the same file that has `......initial_migration.py` from the desktop `migrations` folder.
 8. Except on the version informations, make the following changes to the new migration script inside the project folder:
-   - copy paste lines 10 and 11 from the old file (on desktop) to the new one.
-<img width="685" alt="Screen Shot 2020-05-07 at 9 25 56 pm" src="https://user-images.githubusercontent.com/29667122/81289242-6a914700-90a9-11ea-8360-bfe69d0ba10b.png">
+  - copy paste lines 10 and 11 from the old file (on desktop) to the new one.
+<img width="685" alt="Screen Shot 2020-05-07 at 9 25 56 pm" src="https://user-images.githubusercontent.com/29667122/81349796-11a2cc80-9104-11ea-94c8-5f87e4ff83be.png">
 
-   - change schema name (both on upgrade and downgrade) the auto-generate file will have 'bitschema' on all tables. Change to public on relevant tables (for example, it `tasks-list` should have `public` as schema name) 
-<img width="663" alt="Screen Shot 2020-05-07 at 9 28 24 pm" src="https://user-images.githubusercontent.com/29667122/81289628-12a71000-90aa-11ea-882e-e9e74a72fe2b.png">
-<img width="650" alt="Screen Shot 2020-05-07 at 9 41 26 pm" src="https://user-images.githubusercontent.com/29667122/81290554-9dd4d580-90ab-11ea-9108-ed540f25aa6e.png">
+   - change schema names (both on upgrade and downgrade). The auto-generated file will have 'bitschema' on all tables. Change to `public` on the relevant tables (for example, the `tasks-list` should have `public` as schema name)
+The following tables belong to MS `public` schema: `users, mentorship_relations, tasks_list, tasks_comments`. Whereas `companies, programs, and personal_backgrounds` belong to BIT `bitschema`.
+ 
+<img width="663" alt="Screen Shot 2020-05-07 at 9 28 24 pm" src="https://user-images.githubusercontent.com/29667122/81350596-9b06ce80-9105-11ea-8a42-340c0bbf02f5.png">
+<img width="650" alt="Screen Shot 2020-05-07 at 9 41 26 pm" src="https://user-images.githubusercontent.com/29667122/81350576-93472a00-9105-11ea-84a7-21390f75a279.png">
+
 
    - Add **public.** as schema name for `ForeignKeyConstraints` within tables of `public` schema
 (for example, in `companies` table, instead of [users.id] you should have [public.users.id]
-<img width="752" alt="Screen Shot 2020-05-07 at 9 32 05 pm" src="https://user-images.githubusercontent.com/29667122/81289735-3d916400-90aa-11ea-9343-1c7378120261.png">
+<img width="752" alt="Screen Shot 2020-05-07 at 9 32 05 pm" src="https://user-images.githubusercontent.com/29667122/81350437-45cabd00-9105-11ea-91a4-cdb86ebb1f4e.png">
 
    - remove path reference on custom data type (JsonCustomType and ArrayOfEnum)) inside `tasks_list` and `program` tables to the followings
      for `tasks_list` table:
-<img width="568" alt="Screen Shot 2020-05-07 at 9 35 46 pm" src="https://user-images.githubusercontent.com/29667122/81290232-0bcccd00-90ab-11ea-9fb5-dc50589e880b.png">
+<img width="568" alt="Screen Shot 2020-05-07 at 9 35 46 pm" src="https://user-images.githubusercontent.com/29667122/81350784-15375300-9106-11ea-929c-c4c51009a4e0.png">
 
      for `program` table:
-<img width="692" alt="Screen Shot 2020-05-07 at 9 37 36 pm" src="https://user-images.githubusercontent.com/29667122/81290357-46366a00-90ab-11ea-98d8-80ae7a01b656.png">
+<img width="692" alt="Screen Shot 2020-05-07 at 9 37 36 pm" src="https://user-images.githubusercontent.com/29667122/81350790-19637080-9106-11ea-8d19-99466b1aeb9f.png">
+
+Note: Don't forget to add `sa.` in front of `Enum` on this ArrayOfEnum!
 
 9. Do final check by comparing the old file vs new file of migration scripts.
 10. Once done, run: `flask db upgrade`. This will create the tables inside your database.
+![Screen Shot 2020-05-08 at 8 32 52 am](https://user-images.githubusercontent.com/29667122/81350999-9abb0300-9106-11ea-8fa6-93d8fc9bf73d.png)
 
-Note: The steps above are only for creating the local_data, not the local_data_test. The local_data_test will be created and populated by running the test cases (this is still work-in-progress).
+Note: The steps above are only for creating the `local_data`, not the `local_data_test`. The `local_data_test` will be automatically created and populated when running the test cases _(this is still work-in-progress)_.
 
 Important!!
-At the moment the test cases haven been modified completely, so running the tests will likely to result in a failure. However, a successful set up should allow you to run `python run.py` successfully and open the Swagger UI.
+At the moment the test cases haven't been modified completely, so running the tests will likely to result in failures. However, a successful set up should allow you to run `python run.py` successfully and open the `Swagger UI`.
 
+If, by any chance you feel adventurous and go on to try few tests, when the tests resulted in failures it might or might not fail to remove the tables from the `local_data_test`. If the later happens, don't panic. Just delete all tables in the `local_data_test` by `right clicking` on the table name and selecting `Delete/Drop` option. 
+![Screen Shot 2020-05-08 at 8 41 36 am](https://user-images.githubusercontent.com/29667122/81351533-e3bf8700-9107-11ea-98ab-cedb869ca77a.png)
 
-Happy hacking 👌
+Remember that some tables have relations so you must delete the `child` table first before deleting the `parent` table. Here is the sequence for this particular BIT+MS schemas: `tasks_comments -> mentorship_relations -> tasks_lists -> personal_backgrounds -> programs -> companies -> users`.
+
+That's it. Happy hacking 👌
 
 
