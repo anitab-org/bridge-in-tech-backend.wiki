@@ -38,7 +38,7 @@ You should see 2 schemas, public and bitschema.
 
 <img width="232" alt="Screen Shot 2020-05-07 at 7 21 22 pm" src="https://user-images.githubusercontent.com/29667122/81277632-044ff880-9098-11ea-951e-cc116f1c4851.png">
 
-You can now closed the psql shell by pressing `ctrl+d`.
+You can now closed the psql shell by typing `\q` and hit `enter`.
 
 ## 3rd, Open **pgAdmin4**
 
