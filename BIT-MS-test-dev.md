@@ -67,7 +67,7 @@ Now we are ready to create the database using Flask-Migrate.
 2. Copy and paste the folder (and its content) to the desktop.
 3. Delete the original folder inside your project directory.
 4. Run: `flask db init`. This should create a new `migrations` folder inside your project directory.
-5. Replace the files in the new create folder called `alembic.ini`, `env.py`, and `script.py.mako` with the same file names from inside the `migrations` folder you placed on your desktop before.
+5. Replace the files in the newly created folder called `alembic.ini`, `env.py`, and `script.py.mako` with the same files from inside the `migrations` folder you placed on your desktop before.
 6. Run: `flask db migrate -m `initial migration`. This will create an Alembic migration script under `versions` folder.
 7. Open the migration script that newly created as well as the same file that has `......initial_migration.py` from the desktop `migrations` folder.
 8. Except on the version informations, make the following changes to the new migration script inside the project folder:
