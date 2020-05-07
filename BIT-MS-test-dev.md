@@ -46,6 +46,7 @@ You can now closed the psql shell by typing `\q` and hit `enter`.
 You should see the local_data and when you expand the arrow, you should see the 2 schemas.
 
 <img width="177" alt="Screen Shot 2020-05-07 at 7 40 56 pm" src="https://user-images.githubusercontent.com/29667122/81332474-7c450f80-90e6-11ea-9397-ccb0552f85e9.png">
+
 By default, public schema will be accessible to PUBLIC and postgres users. We need to make sure bitschema and local_data also have the same permission settings.
 To do this, go to `Properties' (top navbar) > `Edit` (top right) and adjust the settings under the `Security` tab to look like the screenshots below.
 
