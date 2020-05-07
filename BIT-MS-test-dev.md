@@ -61,6 +61,6 @@ Now we are ready to create the database using Flask-Migrate.
 
 ## Set up migration script
 
----
+--- (tbc)
 
 
