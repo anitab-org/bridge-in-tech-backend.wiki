@@ -12,7 +12,7 @@ Before you start, you need to have the following installed:
 - [PostgreSQL database](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 - [pgAdmin4](https://www.pgadmin.org)
 
-If this is already installed, you are ready to start.
+If you have these already installed, you are ready to start.
 
 ## 1st, Create a new virtual environment 
 
