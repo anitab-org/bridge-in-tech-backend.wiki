@@ -117,7 +117,7 @@ If, by any chance you feel adventurous and go on to try few tests, when the test
 
 ![Screen Shot 2020-05-08 at 8 41 36 am](https://user-images.githubusercontent.com/29667122/81351533-e3bf8700-9107-11ea-98ab-cedb869ca77a.png)
 
-Remember that some tables have relations so you must delete the `child` table first before deleting the `parent` table. Here is the sequence for this particular BIT+MS schemas: `tasks_comments -> mentorship_relations -> tasks_lists -> personal_backgrounds -> programs -> companies -> users`.
+Remember that some tables have relations so you must delete the `child` table first before deleting the `parent` table. Here is the delete sequence for this particular BIT+MS schemas: `tasks_comments -> mentorship_relations -> tasks_lists -> personal_backgrounds -> programs -> companies -> users`.
 
 That's it. Happy hacking 👌
 
