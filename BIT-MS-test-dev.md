@@ -114,6 +114,7 @@ Important!!
 At the moment the test cases haven't been modified completely, so running the tests will likely to result in failures. However, a successful set up should allow you to run `python run.py` successfully and open the `Swagger UI`.
 
 If, by any chance you feel adventurous and go on to try few tests, when the tests resulted in failures it might or might not fail to remove the tables from the `local_data_test`. If the later happens, don't panic. Just delete all tables in the `local_data_test` by `right clicking` on the table name and selecting `Delete/Drop` option. 
+
 ![Screen Shot 2020-05-08 at 8 41 36 am](https://user-images.githubusercontent.com/29667122/81351533-e3bf8700-9107-11ea-98ab-cedb869ca77a.png)
 
 Remember that some tables have relations so you must delete the `child` table first before deleting the `parent` table. Here is the sequence for this particular BIT+MS schemas: `tasks_comments -> mentorship_relations -> tasks_lists -> personal_backgrounds -> programs -> companies -> users`.
