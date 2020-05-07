@@ -2,7 +2,7 @@
 
 BridgeInTech (BIT) MS-test-dev is a testing branch aimed to test multiple schemas and db migrations of BIT project. It is made as an extension of the existing Mentorship System (MS) `develop` branch. The backend architecture used in this branch is similar to the existing Mentorship System backend which is using Python language and Flask-SQLAlchemy framework. Unlike MS, the database type of this test-branch is only using PostgreSQL database.
 
-The difference from BIT backend to the Mentorship System backend is that BIT MS-test-dev using 2 schemas (MS and BIT) in one database. This architecture design is explained in option 3 of the [Project Proposal Application Flow (p. 14)](https://docs.google.com/document/d/1ZZCOoWdn2yb6N3qrrgK0SRDQPcx2Pp7kz3yDXDRSHUs/edit#heading=h.h1xuf6xi92mt)'s. 
+The difference between the BIT backend and the Mentorship System backend is that BIT MS-test-dev using 2 schemas (MS and BIT) in one database. This architecture design is explained in option 3 of the [Project Proposal Application Flow (p. 14)](https://docs.google.com/document/d/1ZZCOoWdn2yb6N3qrrgK0SRDQPcx2Pp7kz3yDXDRSHUs/edit#heading=h.h1xuf6xi92mt)'s. 
 
 # Setting up
 
