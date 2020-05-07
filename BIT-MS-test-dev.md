@@ -60,7 +60,7 @@ To do this, click on `local_data` on the left sidebar, go to `Properties' (top n
 
 Note: If you happened to create the `local_data` under your username instead of `postgres`, don't worry, don't change anything else, just add `PUBLIC` access on top of the existing one.
 
-### Create and set local_data_test
+* ### Create and set local_data_test
 To set up test database, do the same steps as creating `local_data` above (see `3rd` step), but change the name to `local_data_test` instead. Don't forget to also create `bitschema` as well as [2 other required schemas for PostgreSQL tests](https://github.com/sqlalchemy/sqlalchemy/blob/master/README.unittests.rst): **test_schema** and **test_schema_2**. Remember to change the permission settings to include `PUBLIC` in all added schemas.
 
 Now we are ready to create the tables using Flask-Migrate.
@@ -90,11 +90,12 @@ The following tables belong to MS `public` schema: `users, mentorship_relations,
 (for example, in `companies` table, instead of [users.id] you should have [public.users.id]
 <img width="752" alt="Screen Shot 2020-05-07 at 9 32 05 pm" src="https://user-images.githubusercontent.com/29667122/81350437-45cabd00-9105-11ea-91a4-cdb86ebb1f4e.png">
 
-   - remove path reference on custom data type (JsonCustomType and ArrayOfEnum)) inside `tasks_list` and `program` tables to the followings
+   - remove path reference on custom data type (JsonCustomType and ArrayOfEnum)) inside `tasks_list` and `program` tables to the followings:
      for `tasks_list` table:
 <img width="568" alt="Screen Shot 2020-05-07 at 9 35 46 pm" src="https://user-images.githubusercontent.com/29667122/81350784-15375300-9106-11ea-929c-c4c51009a4e0.png">
 
      for `program` table:
+
 <img width="692" alt="Screen Shot 2020-05-07 at 9 37 36 pm" src="https://user-images.githubusercontent.com/29667122/81350790-19637080-9106-11ea-8d19-99466b1aeb9f.png">
 
 Note: Don't forget to add `sa.` in front of `Enum` on this ArrayOfEnum!
