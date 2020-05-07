@@ -59,7 +59,7 @@ To set up test database, do the same steps as creating `local_data` above, but c
 
 Now we are ready to create the database using Flask-Migrate.
 
-## Set up migration script
+## 4th, Set up migration script
 
 --- (tbc)
 
