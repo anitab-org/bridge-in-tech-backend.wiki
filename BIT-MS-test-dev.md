@@ -91,7 +91,7 @@ Now we are ready to create the database using Flask-Migrate.
 9. Do final check by comparing the old file vs new file of migration scripts.
 10. Once done, run: `flask db upgrade`. This will create the tables inside your database.
 
-Note: The steps above are only creating the local_data, not the local_data_test. The local_data_test will be created and populated by running the test cases.
+Note: The steps above are only for creating the local_data, not the local_data_test. The local_data_test will be created and populated by running the test cases (this is still work-in-progress).
 
 Important!!
 At the moment the test cases haven been modified completely, so running the tests will likely to result in a failure. However, a successful set up should allow you to run `python run.py` successfully and open the Swagger UI.
