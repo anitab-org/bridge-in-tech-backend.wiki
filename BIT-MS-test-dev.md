@@ -53,7 +53,7 @@ You should see the local_data and when you expand the arrow, you should see the 
 <img width="177" alt="Screen Shot 2020-05-07 at 7 40 56 pm" src="https://user-images.githubusercontent.com/29667122/81332474-7c450f80-90e6-11ea-9397-ccb0552f85e9.png">
 
 By default, `public` schema will be accessible to `PUBLIC` and `postgres` users. We need to make sure `bitschema` and `local_data` also have the same permission settings.
-To do this, click on `local_data` on the left sidebar, go to `Properties' (top navbar) > `Edit` (top right) and adjust the settings under the `Security` tab to look like the screenshots below. Do the same with `bitschema`.
+To do this, click on `local_data` on the left sidebar, go to `Properties` (top navbar) > `Edit` (top right) and adjust the settings under the `Security` tab to look like the screenshots below. Do the same with `bitschema`.
 
 <img width="620" alt="Screen Shot 2020-05-07 at 7 47 39 pm" src="https://user-images.githubusercontent.com/29667122/81332957-2f156d80-90e7-11ea-9e15-53a607542388.png">
 
@@ -61,7 +61,10 @@ To do this, click on `local_data` on the left sidebar, go to `Properties' (top n
 Note: If you happened to create the `local_data` under your username instead of `postgres`, don't worry, don't change anything else, just add `PUBLIC` access on top of the existing one.
 
 * ### Create and set local_data_test
-To set up test database, do the same steps as creating `local_data` above (see `3rd` step), but change the name to `local_data_test` instead. Don't forget to also create `bitschema` as well as [2 other required schemas for PostgreSQL tests](https://github.com/sqlalchemy/sqlalchemy/blob/master/README.unittests.rst): **test_schema** and **test_schema_2**. Remember to change the permission settings to include `PUBLIC` in all added schemas.
+To set up the test database, do the same steps as creating `local_data` above (see `3rd` step), but change the name to `local_data_test` instead. Don't forget to also create `bitschema` as well as [2 other required schemas for PostgreSQL tests](https://github.com/sqlalchemy/sqlalchemy/blob/master/README.unittests.rst): **test_schema** and **test_schema_2**. Remember to change the permission settings to include `PUBLIC` in all added schemas.
+Your local_data_test database should look like this screenshot now.
+
+![Screen Shot 2020-05-08 at 9 06 39 am](https://user-images.githubusercontent.com/29667122/81353043-6564e400-910b-11ea-8ca5-33d539cb04c7.png)
 
 Now we are ready to create the tables using Flask-Migrate.
 
@@ -102,6 +105,7 @@ Note: Don't forget to add `sa.` in front of `Enum` on this ArrayOfEnum!
 
 9. Do final check by comparing the old file vs new file of migration scripts.
 10. Once done, run: `flask db upgrade`. This will create the tables inside your database.
+
 ![Screen Shot 2020-05-08 at 8 32 52 am](https://user-images.githubusercontent.com/29667122/81350999-9abb0300-9106-11ea-8fa6-93d8fc9bf73d.png)
 
 Note: The steps above are only for creating the `local_data`, not the `local_data_test`. The `local_data_test` will be automatically created and populated when running the test cases _(this is still work-in-progress)_.
