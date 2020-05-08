@@ -14,7 +14,7 @@
     * [Community Bonding - Proposal Review](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit)
     * 1st Evaluation Goals
     * 2nd Evaluation Goals
-    * 3rd Evaluation Goals
+    * Final Evaluation Goals
 * Meetings Minutes
   * Project meetings
   * Team building sessions
