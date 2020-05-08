@@ -21,7 +21,7 @@ In order to engage with the community, you can sign up on [AnitaB.org Open Sourc
 
 A primary goal of Systers is to be inclusive of the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
 
-See the full [Code of Conduct](http://systers.io/code-of-conduct) and the [Reporting Guidelines](http://systers.io/reporting-guidelines).
+See the full [Code of Conduct](.github/CODE_OF_CONDUCT.md) and the [Reporting Guidelines](.github/REPORTING_GUIDELINES.md).
 
 
 # Contact
