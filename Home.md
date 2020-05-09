@@ -21,7 +21,7 @@ In order to engage with the community, you can sign up on [AnitaB.org Open Sourc
 
 A primary goal of Systers is to be inclusive of the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
 
-See the full [Code of Conduct](.github/CODE_OF_CONDUCT.md) and the [Reporting Guidelines](.github/REPORTING_GUIDELINES.md).
+See the full [Code of Conduct](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/CODE_OF_CONDUCT.md)) and the [Reporting Guidelines](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/REPORTING_GUIDELINES.md).
 
 
 # Contact
