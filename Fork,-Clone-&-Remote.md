@@ -4,3 +4,37 @@ Note: This is only needed if you want to contribute to the project.
 
 If you want to contribute to the project you will have to create your own copy of the project on GitHub. You can do this by clicking the **Fork** button that can be found on the top right corner of the [landing page]() of the repository.
 
+
+
+## Clone
+
+Note: For this you need to install [git](https://git-scm.com) on your machine. You can download the git tool from [here](https://git-scm.com/downloads).
+
+* If you have forked the project, run the following command -
+
+`git clone https://github.com/YOUR_GITHUB_USER_NAME/bridge-in-tech-backend`
+
+where YOUR_GITHUB_USER_NAME is your GitHub handle.
+
+If you haven't forked the project, run the following command -
+
+`git clone https://github.com/anitab-org/bridge-in-tech-backend`
+
+## Remote
+
+**Note**: This is only needed if you want to contribute to the project.
+
+When a repository is cloned, it has a default remote named origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you should add another remote named upstream. For this project it can be done by running the following command -
+
+`git remote add upstream https://github.com/anitab-org/bridge-in-tech-backend`
+
+You can check that the previous command worked by running git remote -v. You should see the following output:
+
+```
+$ git remote -v
+origin  https://github.com/YOUR_GITHUB_USER_NAME/bridge-in-tech-backend (fetch)
+origin  https://github.com/YOUR_GITHUB_USER_NAME/bridge-in-tech-backend (push)
+upstream        https://github.com/anitab-org/bridge-in-tech-backend.git (fetch)
+upstream        https://github.com/anitab-org/bridge-in-tech-backendd.git (push)
+```
+
