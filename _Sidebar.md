@@ -1,6 +1,6 @@
 * [Home](https://github.com/anitab-org/bridge-in-tech-backend/wiki)
-* About AnitaB.org
-* Getting Started
+* [About AnitaB.org](https://anitab.org)
+* [Getting Started](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Getting-Started)
 
 ##### Documentation
 * Development
