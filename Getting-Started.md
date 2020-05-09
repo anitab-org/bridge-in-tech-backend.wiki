@@ -6,7 +6,7 @@ Here's what you can do to know more about the project:
 
 * Read Documentation available on [GitHub Wiki](https://github.com/anitab-org/bridge-in-tech-backend/wiki) and [README]();
 * You can join the [#bridge-in-tech](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech) channel on [AnitaB.org Open Source Zulip](https://anitab-org.zulipchat.com), to see or participate in the project's discussion;
-* You can browse the code on GitHub or even on your workspace after [cloning it]().
+* You can browse the code on GitHub or even on your workspace after [cloning it](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Fork,-Clone-&-Remote#clone).
 
 ## Choose a working item
 
@@ -25,8 +25,8 @@ In short:
 1. [Setup remotes](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Fork,-Clone-&-Remote#remote) to keep your develop branch with AnitaB.org repository;
 1. Create a specific branch based from develop branch for your specific feature;
 1. Start coding;
-1. Make sure you follow this [Commit Message Style Guide]();
-1. Once you finish working on your issue, submit a Pull Request (PR) [(following the template provided)]();
+1. Make sure you follow this [Commit Message Style Guide](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Commit-Message-Style-Guide);
+1. Once you finish working on your issue, submit a Pull Request (PR) [(following the template provided)](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/PULL_REQUEST_TEMPLATE.md);
 1. If the reviewers request changes on your PR, make the changes (this can be a back and forth process where you make changes according to reviewers feedback);
 1. Make sure when you finish your changes you squash your commits into a single commit;
 1. Once the reviewers approve your PR, they can merge and your code will finally be part of the main repository!
