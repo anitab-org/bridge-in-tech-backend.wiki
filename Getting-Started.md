@@ -20,9 +20,9 @@ Here's what you can do to know more about the project:
 Before you start working check the [Contribution Guidelines](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/CONTRIBUTING.md) to make sure you can follow the best practises.
 In short:
 
-1. [Fork the project]() into your profile;
-1. [Clone the project]() into your workspace on your computer;
-1. [Setup remotes]() to keep your develop branch with AnitaB.org repository;
+1. [Fork the project](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Fork,-Clone-&-Remote#fork) into your profile;
+1. [Clone the project](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Fork,-Clone-&-Remote#clone) into your workspace on your computer;
+1. [Setup remotes](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Fork,-Clone-&-Remote#remote) to keep your develop branch with AnitaB.org repository;
 1. Create a specific branch based from develop branch for your specific feature;
 1. Start coding;
 1. Make sure you follow this [Commit Message Style Guide]();
