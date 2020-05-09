@@ -14,7 +14,7 @@ _**Note**: For this you need to install [git](https://git-scm.com) on your machi
 
 `git clone https://github.com/YOUR_GITHUB_USER_NAME/bridge-in-tech-backend`
 
-where YOUR_GITHUB_USER_NAME is your GitHub handle.
+where `YOUR_GITHUB_USER_NAME` is your GitHub handle.
 
 If you haven't forked the project, run the following command -
 
