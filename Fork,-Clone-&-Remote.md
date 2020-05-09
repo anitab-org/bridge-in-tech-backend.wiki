@@ -1,6 +1,6 @@
 ## Fork
 
-Note: This is only needed if you want to contribute to the project.
+_**Note**: This is only needed if you want to contribute to the project_.
 
 If you want to contribute to the project you will have to create your own copy of the project on GitHub. You can do this by clicking the **Fork** button that can be found on the top right corner of the [landing page]() of the repository.
 
@@ -8,7 +8,7 @@ If you want to contribute to the project you will have to create your own copy o
 
 ## Clone
 
-Note: For this you need to install [git](https://git-scm.com) on your machine. You can download the git tool from [here](https://git-scm.com/downloads).
+_**Note**: For this you need to install [git](https://git-scm.com) on your machine. You can download the git tool from [here](https://git-scm.com/downloads)_.
 
 * If you have forked the project, run the following command -
 
@@ -22,7 +22,7 @@ If you haven't forked the project, run the following command -
 
 ## Remote
 
-**Note**: This is only needed if you want to contribute to the project.
+_**Note**: This is only needed if you want to contribute to the project_.
 
 When a repository is cloned, it has a default remote named origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you should add another remote named upstream. For this project it can be done by running the following command -
 
