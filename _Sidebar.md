@@ -1,8 +1,5 @@
 * [Home](https://github.com/anitab-org/bridge-in-tech-backend/wiki)
-* [Code of Conduct](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/CODE_OF_CONDUCT.md)
-* [Contributing Guidelines](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/CONTRIBUTING.md)
-* [Pull Request Template](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/PULL_REQUEST_TEMPLATE.md)
-* [Reporting Guidelines](.github/REPORTING_GUIDELINES.md)
+* About AnitaB.org
 
 ##### Documentation
 * Development
