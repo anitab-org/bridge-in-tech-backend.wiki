@@ -17,8 +17,7 @@ Here's what you can do to know more about the project:
 
 ## Start working
 
-Before you start working check the [Contribution Guidelines](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/CONTIBUTING.md) to make sure you can follow the best practises.
-
+Before you start working check the [Contribution Guidelines](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/CONTRIBUTING.md) to make sure you can follow the best practises.
 In short:
 
 1. [Fork the project]() into your profile;
