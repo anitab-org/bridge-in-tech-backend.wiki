@@ -13,11 +13,7 @@
     * 1st Evaluation Goals
     * 2nd Evaluation Goals
     * Final Evaluation Goals
-* Meetings Minutes
-  * Project meetings
-  * Team building sessions
-  * [1:1 with Isabel](https://docs.google.com/document/d/1ZmrY6aZS7rLrNo0GLuY-PX8abPl1S-cJGBsHodxhzUE/edit)
-  * [2:1 with Foong and Ramit](https://docs.google.com/document/d/1L5sTM45NV3pz9YJ9ykKpRGokm_PVo6aCKelO4pzH2qM/edit)
-##### GSoC students
+* [Meetings Minutes](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit?usp=sharing)
+  ##### GSoC students
 * [2020 - Maya Treacy](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy)
 
