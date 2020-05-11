@@ -7,7 +7,7 @@ Bridge-In-Tech is an application inspired by the existing [AnitaB.org Mentorship
 
 This project was proposed as [an original project of Google Summer of Code 2020](https://summerofcode.withgoogle.com/organizations/4752039663370240/), by [Maya Treacy](https://github.com/mtreacy002). Maya is going to be mentored by [Ramit Sawhney](https://github.com/ramitsawhney27), [Foong Min Wong](https://github.com/foongminwong) and [Isabel Costa](https://github.com/isabelcosta). Isabel will also have a double role as the project manager. You can see Maya's [proposal here](https://docs.google.com/document/d/1ZZCOoWdn2yb6N3qrrgK0SRDQPcx2Pp7kz3yDXDRSHUs/edit#heading=h.h1xuf6xi92mt).
 
-The frontend of this application will be an Android mobile application. The link to the repository can be found [here](https://github.com/anitab-org/bridge-in-tech-android).
+The frontend of this application will be a Web application using **(tech stack tba)**. The link to the repository can be found [here](https://github.com/anitab-org/bridge-in-tech-android).
 
 # AnitaB.org Open Source
 
