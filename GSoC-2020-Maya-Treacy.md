@@ -63,7 +63,7 @@ Ongoing discussions and getting advice from mentors advice.
 * Set Zenhub as Project Management Board 
 
 #### How does your progress compare to your project schedule?
-* I've made some adjustment to project schedule on the proposal as explained in the blocker section above.
+I've made some adjustment to project schedule on the proposal as explained in the blocker section above.
 
 #### Blog post for Week 1 [Intro post](https://medium.com/@mtreacy002/intro-to-google-summer-of-code-2020-with-anitab-org-open-source-d89dd5b32b5d?sk=24531569d7757f865ddf11f2a11599e3):
 
