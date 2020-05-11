@@ -29,7 +29,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 
 **_(The next section is going to be updated weekly)_**
-## Weekly Status Report for Week X
+## Weekly Status Report for Week 1
 
 #### What have you accomplished this week (list specific items accomplished)?
 1. Started Wiki [student profile](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy) page for anitab-org/bridge-in-tech-backend
