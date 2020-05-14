@@ -8,12 +8,12 @@ I will be working on backend and frontend of Bridge-In-Tech application. My ment
 
 | Days | Hours (AEST = UTC+10) | Meetings | Tools |
 | ---- | ----------------------- | ------- | ---- |
-| Monday | 08:00AM - 04:00PM | Scrum Check-in (03:00PM) | Zulip | 
+| Monday | 08:00AM - 04:00PM | Scrum Check-in (08:00AM) | Zulip | 
 | Tuesday | 08:00AM - 04:00PM | ---- | Zulip |
-| Wednesday | 08:00AM - 04:00PM | Scrum Check-In (03:00PM), Weekly Team Meeting (11:00PM) | Zulip, Hangout |
+| Wednesday | 08:00AM - 04:00PM | Scrum Check-In (08:00AM), Weekly Team Meeting (11:00PM) | Zulip, Hangout |
 | Thursday | 08:00AM - 04:00PM | ---- | Zulip |
-| Friday | 08:00AM - 04:00PM | Scrum Check-In (03:00PM)| Zulip, Hangout | 
-| Saturday | 08:00AM - 04:00PM | Weekly 1:1 with Isabel (08:00PM), GSoC Happy Hour (12:30AM) | Zulip, Hangout |
+| Friday | 08:00AM - 04:00PM | Scrum Check-In (08:00AM)| Zulip, Hangout | 
+| Saturday | 08:00AM - 04:00PM | Weekly GSoC Happy Hour (12:30AM), Weekly 1:1 with Isabel (08:00PM), Weekly Team Building (11:00PM) | Zulip, Zoom, Hangout |
 | Sunday | 08:00AM - 04:00PM | Weekly 2:1 Meeting with Foong and Ramit (11:00PM) | Zulip, Hangout |
 
 
