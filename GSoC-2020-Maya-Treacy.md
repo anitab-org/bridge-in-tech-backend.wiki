@@ -40,9 +40,8 @@ I'm a final year student of Master of Information Technology at Monash Universit
 1. Updated ERD and responded to mentors questions on [issue#12](https://github.com/anitab-org/bridge-in-tech-backend/issues/12#issuecomment-628329216) as discussed in the meeting above
 1. Created high-fidelity mockup for Register page [issue#2](https://github.com/anitab-org/bridge-in-tech-web/issues/2#issuecomment-628959665) bridge-in-tech-web
 1. Helped troubleshoot Android/Flutter Travis-build  apks on [Zulip #mentorship-system > Android](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system/topic/Android/near/197634325)
-1. Drafted API endpoints and related CRUD operations for Users API service ([link to file](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit#heading=h.kuvjowaa2l13))
 1. Attended Happy Hour Sat, 16th
-1. Posted API endpoints and CRUD operation draft on [issue#15 bridge-in-tech-backend](https://github.com/anitab-org/bridge-in-tech-backend/issues/15#issuecomment-629482876) to get mentors' feedback.
+1. Drafted and Posted API endpoints and CRUD operation draft on [issue#15 bridge-in-tech-backend](https://github.com/anitab-org/bridge-in-tech-backend/issues/15#issuecomment-629482876) to get mentors' feedback.
 1. Updated Wiki Weekly Report Week 1, Mon, May 11th and drafted Wiki Weekly Report Week 2, Mon, May 18th
 
 
