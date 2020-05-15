@@ -43,6 +43,8 @@ I'm a final year student of Master of Information Technology at Monash Universit
 1. Drafted API endpoints and related CRUD operations for Users API service ([link to file](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit#heading=h.kuvjowaa2l13))
 1. Attended Happy Hour Sat, 16th
 1. Posted API endpoints and CRUD operation draft on [issue#15 bridge-in-tech-backend](https://github.com/anitab-org/bridge-in-tech-backend/issues/15#issuecomment-629482876) to get mentors' feedback.
+1. Updated Wiki Weekly Report Week 1, Mon, May 11th and drafted Wiki Weekly Report Week 2, Mon, May 18th
+
 
 
 #### What issues or roadblocks have you encountered this week?
