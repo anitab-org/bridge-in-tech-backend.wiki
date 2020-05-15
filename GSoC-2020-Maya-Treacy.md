@@ -34,12 +34,16 @@ I'm a final year student of Master of Information Technology at Monash Universit
 1. Posted daily Zulip checkins: May [12th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197202781), [13th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197361469), [14th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197475753), [15th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197631025), [16th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197755048),
 1. Created Epics for Coding Phases: [First](https://github.com/anitab-org/bridge-in-tech-backend/issues/16), [Second](https://github.com/anitab-org/bridge-in-tech-backend/issues/17), [Final](https://github.com/anitab-org/bridge-in-tech-backend/issues/18) Coding Phases
 1. Created and pushed [test-dev1](https://github.com/mtreacy002/mentorship-backend/tree/test-dev1) on existing Mentorship System code for the ERD mentioned above
+1. Attended Isabel’s Office Hour, Tue, 12th
 1. Attended BridgeInTech [Team weekly meeting, Wed, 13th AEST](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.1gwmpact2ge7), with mentors
 1. Updated [option 2 issue#10](https://github.com/anitab-org/bridge-in-tech-backend/issues/10#issuecomment-628268335) of App Flow as discussed in [Team Weekly Meeting, May 13th](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.1gwmpact2ge7)
 1. Updated ERD and responded to mentors questions on [issue#12](https://github.com/anitab-org/bridge-in-tech-backend/issues/12#issuecomment-628329216) as discussed in the meeting above
 1. Created high-fidelity mockup for Register page [issue#2](https://github.com/anitab-org/bridge-in-tech-web/issues/2#issuecomment-628959665) bridge-in-tech-web
 1. Helped troubleshoot Android/Flutter Travis-build  apks on [Zulip #mentorship-system > Android](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system/topic/Android/near/197634325)
 1. Drafted API endpoints and related CRUD operations for Users API service ([link to file](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit#heading=h.kuvjowaa2l13))
+1. Attended Happy Hour Sat, 16th
+1. Posted API endpoints and CRUD operation draft on [issue#15 bridge-in-tech-backend](https://github.com/anitab-org/bridge-in-tech-backend/issues/15#issuecomment-629482876) to get mentors feedback.
+
 
 #### What issues or roadblocks have you encountered this week?
 
