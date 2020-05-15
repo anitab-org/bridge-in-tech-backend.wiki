@@ -29,19 +29,75 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 
 **_(The next section is going to be updated weekly)_**
-## Weekly Status Report for Week 1
+## Weekly Status Report for Week 1, Monday, May 18th (Draft)
+#### What have you accomplished this week (list specific items accomplished)?
+1. Posted daily Zulip checkins: May [12th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197202781), [13th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197361469), [14th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197475753), [15th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197631025), [16th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197755048),
+1. Created Epics for Coding Phases: [First](https://github.com/anitab-org/bridge-in-tech-backend/issues/16), [Second](https://github.com/anitab-org/bridge-in-tech-backend/issues/17), [Final](https://github.com/anitab-org/bridge-in-tech-backend/issues/18) Coding Phases
+1. Created and pushed [test-dev1](https://github.com/mtreacy002/mentorship-backend/tree/test-dev1) on existing Mentorship System code for the ERD mentioned above
+1. Attended BridgeInTech [Team weekly meeting, Wed, 13th AEST](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.1gwmpact2ge7), with mentors
+1. Updated [option 2 issue#10](https://github.com/anitab-org/bridge-in-tech-backend/issues/10#issuecomment-628268335) of App Flow as discussed in [Team Weekly Meeting, May 13th](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.1gwmpact2ge7)
+1. Updated ERD and responded to mentors questions on [issue#12](https://github.com/anitab-org/bridge-in-tech-backend/issues/12#issuecomment-628329216) as discussed in the meeting above
+1. Created high-fidelity mockup for Register page [issue#2](https://github.com/anitab-org/bridge-in-tech-web/issues/2#issuecomment-628959665) bridge-in-tech-web
+1. Helped troubleshoot Android/Flutter Travis-build  apks on [Zulip #mentorship-system > Android](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system/topic/Android/near/197634325)
+1. Drafted API endpoints and related CRUD operations for Users API service ([link to file](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit#heading=h.kuvjowaa2l13))
+
+#### What issues or roadblocks have you encountered this week?
+
+#### Have they been resolved, and if so, how?
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+#### Is further assistance necessary to resolve existing issues?
+* Mentors approval on ERD design - [issue#12 backend](https://github.com/anitab-org/bridge-in-tech-backend/issues/12#issuecomment-628329216)
+* Mentors approval on App Flow - [issue#10 backend](https://github.com/anitab-org/bridge-in-tech-backend/issues/10#issuecomment-628268335)
+* Mentors approval on Register Mockup - [issue#2 web](https://github.com/anitab-org/bridge-in-tech-web/issues/2#issuecomment-628959665)
+* Mentors approval on Users API endpoints and CRUD operations - [issue#15 backend](https://github.com/anitab-org/bridge-in-tech-backend/issues/15#issuecomment-629482876)
+
+#### What do you plan to accomplish next week?
+
+#### How does your progress compare to your project schedule?
+On par so far... 🤞 
+
+#### Blog post for Week 2: Not Applicable
+
+
+## Weekly Status Report for Week 1, Monday, May 11th
 
 #### What have you accomplished this week (list specific items accomplished)?
-1. Started Wiki [student profile](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy) page for anitab-org/bridge-in-tech-backend
-2. Started Wiki sidebar for [anitab-org/bridge-in-tech-backend(https://github.com/anitab-org/bridge-in-tech-backend)
-3. Created and shared link to [Intro to Google Summer of Code 2020 with AnitaB.org Open Source](https://medium.com/@mtreacy002/intro-to-google-summer-of-code-2020-with-anitab-org-open-source-d89dd5b32b5d?sk=24531569d7757f865ddf11f2a11599e3)
-4. Reflected on the initial proposal. Noted some potential changes to the proposal in the [Technical Discussions](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit#heading=h.gfxf99xhgujm) doc
-5. [1:1 with Isabel on Thursday, May 7th AEST](https://docs.google.com/document/d/1ZmrY6aZS7rLrNo0GLuY-PX8abPl1S-cJGBsHodxhzUE/edit#heading=h.piphce69k9xr)
-6. Pushed test-dev to remote repo at [https://github.com/mtreacy002/mentorship-backend](https://github.com/mtreacy002/mentorship-backend) to test multiple schemas and db migrations
-7. Completed and added to wiki [BIT MS-test-dev setup instructions](https://github.com/anitab-org/bridge-in-tech-backend/wiki/BIT-MS-test-dev)
-8. Version Control - Repository (got write access) and Zenhub setup
-9. Created Weekly Report Template
-10. Created [Weekly Scrum Progress Template](https://docs.google.com/document/d/1GFeYF7LQV7gG0Cu0lE6Yuit0FVhuUxV-B6c1jBxbro8/edit?usp=sharing)
+1. Completed Wiki [student profile](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy) page for anitab-org/bridge-in-tech-backend
+1. Started and added the followings to wiki sidebar and content:
+    * [About AnitaB.org page link](https://anitab.org/)
+    * [Getting Started page](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Getting-Started)
+    * [Commit Message Style Guide page](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Commit-Message-Style-Guide)
+    * [Fork, Clone and Remote page](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Fork,-Clone-&-Remote)
+    * [Technical Discussions doc link](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit)
+    * [Weekly Scrum Progress Updates doc link](https://docs.google.com/document/d/1GFeYF7LQV7gG0Cu0lE6Yuit0FVhuUxV-B6c1jBxbro8/edit#heading=h.urum71w6ib58)
+    * [Community Bonding - Proposal Review doc link](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit)
+    * [Meeting minutes](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit?usp=sharing)
+1. Created and shared link to [Intro to Google Summer of Code 2020 with AnitaB.org Open Source](https://medium.com/@mtreacy002/intro-to-google-summer-of-code-2020-with-anitab-org-open-source-d89dd5b32b5d?sk=24531569d7757f865ddf11f2a11599e3)
+1. Reflected on the initial proposal. Noted some potential changes to the proposal in the [Technical Discussions](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit#heading=h.gfxf99xhgujm) doc
+1. [1:1 with Isabel on Thursday, May 7th AEST](https://docs.google.com/document/d/1ZmrY6aZS7rLrNo0GLuY-PX8abPl1S-cJGBsHodxhzUE/edit#heading=h.piphce69k9xr)
+1. Pushed test-dev to remote repo at [https://github.com/mtreacy002/mentorship-backend](https://github.com/mtreacy002/mentorship-backend) to test multiple schemas and db migrations
+1. Completed and added to wiki [BIT MS-test-dev setup instructions](https://github.com/anitab-org/bridge-in-tech-backend/wiki/BIT-MS-test-dev)
+1. Version Control - Repository (got write access) and Zenhub setup
+1. Created Weekly Report Template
+1. Created [Weekly Scrum Progress Template](https://docs.google.com/document/d/1GFeYF7LQV7gG0Cu0lE6Yuit0FVhuUxV-B6c1jBxbro8/edit?usp=sharing)
+1. Helped a new contributor to troubleshoot bridge-in-tech-backend PR#2.
+1. [1:1 with Isabel, Saturday, May 9th AEST](https://docs.google.com/document/d/1ZmrY6aZS7rLrNo0GLuY-PX8abPl1S-cJGBsHodxhzUE/edit#heading=h.s6lta0ftbv8)
+1. Posted Zulip checkins: May [9th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197013598)(1st), [10th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197013598), [11th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197082200) 
+1. Set a new target for finalising Tech stack, App flow & architecture, and MVP. Not feasible to do them within one week. New target 2-3 weeks.
+1. Created 3 Epics ([Project](https://github.com/anitab-org/bridge-in-tech-backend/issues/4), [Backend](https://github.com/anitab-org/bridge-in-tech-backend/issues/5) and [Frontend](https://github.com/anitab-org/bridge-in-tech-backend/issues/6) Overviews) on Zenhub to track discussions on proposal review 
+1. Participated in Mentorship Flutter DevEnv Setup session, May 10th AEST
+1. Created [issue#7](https://github.com/anitab-org/bridge-in-tech-backend/issues/7) and [issue#8](https://github.com/anitab-org/bridge-in-tech-backend/issues/8) for Project Overview epic.
+1. [2:1 meeting with Ramit and Foong, May 10th AEST](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.5lv1sl92uaiz)
+1. Created [issue#9](https://github.com/anitab-org/bridge-in-tech-backend/issues/9), [issue#10](https://github.com/anitab-org/bridge-in-tech-backend/issues/10), [issue#11](https://github.com/anitab-org/bridge-in-tech-backend/issues/11)  for Project Overview epic.
+1. Created [issue#12](https://github.com/anitab-org/bridge-in-tech-backend/issues/12), [issue#13](https://github.com/anitab-org/bridge-in-tech-backend/issues/13), [issue#14](https://github.com/anitab-org/bridge-in-tech-backend/issues/14), for Backend Overview epic.
+1. Updated Wiki Weekly report with [Week 1 Report](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy)
+1. Continued supporting the new contributor and helped her finalized issue on [PR#2](https://github.com/anitab-org/bridge-in-tech-backend/pull/2).
+1. Reviewed [PR#3](https://github.com/anitab-org/bridge-in-tech-backend/pull/3)
+1. Started working on [issue#12](https://github.com/anitab-org/bridge-in-tech-backend/issues/12) Planning: ERD - Backend Overview
+
+
 
 #### What issues or roadblocks have you encountered this week?
 Getting familiar with routines (scrum checkins, daily zulip checkins) and repository wiki. 
@@ -50,7 +106,7 @@ Getting familiar with routines (scrum checkins, daily zulip checkins) and reposi
 Yes, asking for advice from mentors and observing other's (May admin's) checkins
 
 #### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
-It is impossible to target milestones for finalizing tech stack, app flow/architecture, MVP and project requirement to be done in the first week of GSoC. I set a new target to complete them within 2 - 3 weeks into GSoC.
+Trialling BIT+MS schemas without MS alteration only can be done after [issue#10](https://github.com/anitab-org/bridge-in-tech-backend/issues/10) is finalized or at least drafted
 
 #### Is further assistance necessary to resolve existing issues?
 Ongoing discussions and getting advice from mentors advice.
