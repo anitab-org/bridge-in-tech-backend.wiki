@@ -33,19 +33,17 @@ I'm a final year student of Master of Information Technology at Monash Universit
 #### What have you accomplished this week (list specific items accomplished)?
 1. Posted daily Zulip checkins: May [12th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197202781), [13th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197361469), [14th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197475753), [15th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197631025), [16th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197755048), [17th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197820164), [18th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197870780)
 1. Created Epics for Coding Phases: [First](https://github.com/anitab-org/bridge-in-tech-backend/issues/16), [Second](https://github.com/anitab-org/bridge-in-tech-backend/issues/17), [Final](https://github.com/anitab-org/bridge-in-tech-backend/issues/18) Coding Phases
-1. Created and pushed [test-dev1](https://github.com/mtreacy002/mentorship-backend/tree/test-dev1) on existing Mentorship System code for the ERD mentioned above
+1. Created and pushed [test-dev1](https://github.com/mtreacy002/mentorship-backend/tree/test-dev1) on existing Mentorship System code to test idea on ERD [issue#12](https://app.zenhub.com/workspaces/anitab-org--bridge-in-tech-5eb4e57d7612bc0d786c1c86/issues/anitab-org/bridge-in-tech-backend/12) 
 1. Attended Isabel’s Office Hour, Tue, 12th
 1. Attended BridgeInTech [Team weekly meeting, Wed, 13th AEST](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.1gwmpact2ge7), with mentors
-1. Updated [option 2 issue#10](https://github.com/anitab-org/bridge-in-tech-backend/issues/10#issuecomment-628268335) of App Flow as discussed in [Team Weekly Meeting, May 13th](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.1gwmpact2ge7)
+1. Worked on issue#10 (App Flow) with [option 5 as the latest update](https://github.com/anitab-org/bridge-in-tech-backend/issues/10#issuecomment-629805134)
 1. Updated ERD and responded to mentors questions on [issue#12](https://github.com/anitab-org/bridge-in-tech-backend/issues/12#issuecomment-628329216) as discussed in the meeting above
 1. Created high-fidelity mockup for Register page [issue#2](https://github.com/anitab-org/bridge-in-tech-web/issues/2#issuecomment-628959665) bridge-in-tech-web
 1. Helped troubleshoot Android/Flutter Travis-build  apks on [Zulip #mentorship-system > Android](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system/topic/Android/near/197634325)
 1. Attended Happy Hour Sat, 16th
 1. Drafted and Posted API endpoints and CRUD operation draft on [issue#15 bridge-in-tech-backend](https://github.com/anitab-org/bridge-in-tech-backend/issues/15#issuecomment-629482876) to get mentors' feedback.
-1. Updated Wiki Weekly Report Week 1, Mon, May 11th and drafted Wiki Weekly Report Week 2, Mon, May 18th
 1. Created [test-schema](https://github.com/mtreacy002/bridge-in-tech-backend/tree/test-schema) branch on forked repo bridge-in-tech-backend and started working on db models and flask server
 1. Attended [1:1 meeting with Isabel, May 16th AEST](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.hzrx5xnujifl)
-1. Worked [option 5 on issue#10 for App Flow](https://github.com/anitab-org/bridge-in-tech-backend/issues/10#issuecomment-629805134)
 1. Attended Weekly Team Building, May 16th AEST
 1. Helped QA tester with test steps to test [PR#556](https://github.com/anitab-org/mentorship-backend/pull/556) on [Zulip](https://anitab-org.zulipchat.com/#narrow/stream/216325-quality-assurance/topic/PR.20that.20needs.20Testing/near/197813978)
 1. Attended [2:1 meeting with Foong and Ramit, May 17th AEST](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.kytbpqh9f6vs)
