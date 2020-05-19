@@ -4,15 +4,18 @@
 
 ##### Documentation
 * Development
-  * [BIT MS-test-dev](https://github.com/anitab-org/bridge-in-tech-backend/wiki/BIT-MS-test-dev)
+  * [BIT test-schema](https://github.com/mtreacy002/bridge-in-tech-backend/tree/test-schema)
 * Work-In-Progress
+  * [Community Bonding - Proposal Review](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit)
   * [Technical Discussions](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit)
   * [Weekly Scrum Progress Updates](https://docs.google.com/document/d/1GFeYF7LQV7gG0Cu0lE6Yuit0FVhuUxV-B6c1jBxbro8/edit#heading=h.urum71w6ib58)
   * Milestones
-    * [Community Bonding - Proposal Review](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit)
-    * 1st Evaluation Goals
-    * 2nd Evaluation Goals
-    * Final Evaluation Goals
+    * [Project Overview](https://github.com/anitab-org/bridge-in-tech-backend/issues/4)
+    * [Backend Overview](https://github.com/anitab-org/bridge-in-tech-backend/issues/5)
+    * [Frontend Overview](https://github.com/anitab-org/bridge-in-tech-backend/issues/6)
+    * [1st Coding Phase](https://github.com/anitab-org/bridge-in-tech-backend/issues/16)
+    * [2nd Coding Phase](https://github.com/anitab-org/bridge-in-tech-backend/issues/17)
+    * [Final Coding Phase](https://github.com/anitab-org/bridge-in-tech-backend/issues/18)
 * [Meetings Minutes](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit?usp=sharing)
   ##### GSoC students
 * [2020 - Maya Treacy](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy)
