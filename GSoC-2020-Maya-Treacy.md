@@ -63,7 +63,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 * On going discussions with mentors on issues within [Project](https://app.zenhub.com/workspaces/anitab-org--bridge-in-tech-5eb4e57d7612bc0d786c1c86/issues/anitab-org/bridge-in-tech-backend/4), [Backend](https://app.zenhub.com/workspaces/anitab-org--bridge-in-tech-5eb4e57d7612bc0d786c1c86/issues/anitab-org/bridge-in-tech-backend/5) and [Frontend](https://app.zenhub.com/workspaces/anitab-org--bridge-in-tech-5eb4e57d7612bc0d786c1c86/issues/anitab-org/bridge-in-tech-backend/6) Overview Epics. 
 
 #### What do you plan to accomplish next week?
-* Finalize [Project]((https://app.zenhub.com/workspaces/anitab-org--bridge-in-tech-5eb4e57d7612bc0d786c1c86/issues/anitab-org/bridge-in-tech-backend/4) and [Backend]((https://app.zenhub.com/workspaces/anitab-org--bridge-in-tech-5eb4e57d7612bc0d786c1c86/issues/anitab-org/bridge-in-tech-backend/5)) Overviews
+* Finalize [Project](https://app.zenhub.com/workspaces/anitab-org--bridge-in-tech-5eb4e57d7612bc0d786c1c86/issues/anitab-org/bridge-in-tech-backend/4) and [Backend](https://app.zenhub.com/workspaces/anitab-org--bridge-in-tech-5eb4e57d7612bc0d786c1c86/issues/anitab-org/bridge-in-tech-backend/5) Overviews
 
 #### How does your progress compare to your project schedule?
 Only one week left to finalize project and backend overviews before moving to frontend overview.... Not looking good? 🤔 
