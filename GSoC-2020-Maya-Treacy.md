@@ -29,7 +29,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 
 **_(The next section is going to be updated weekly)_**
-## Weekly Status Report for Week 2, Monday, May 18th
+## Weekly Status Report for Week 2, ending Monday, May 18th
 #### What have you accomplished this week (list specific items accomplished)?
 1. Posted daily Zulip checkins: May [12th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197202781), [13th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197361469), [14th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197475753), [15th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197631025), [16th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197755048), [17th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197820164), [18th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197870780)
 1. Created Epics for Coding Phases: [First](https://github.com/anitab-org/bridge-in-tech-backend/issues/16), [Second](https://github.com/anitab-org/bridge-in-tech-backend/issues/17), [Final](https://github.com/anitab-org/bridge-in-tech-backend/issues/18) Coding Phases
@@ -71,7 +71,7 @@ Only one week left to finalize project and backend overviews before moving to fr
 #### Blog post for Week 2: Not Applicable
 
 
-## Weekly Status Report for Week 1, Monday, May 11th
+## Weekly Status Report for Week 1, ending Monday, May 11th
 
 #### What have you accomplished this week (list specific items accomplished)?
 1. Completed Wiki [student profile](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy) page for anitab-org/bridge-in-tech-backend
