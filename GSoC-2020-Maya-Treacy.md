@@ -29,6 +29,48 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 
 **_(The next section is going to be updated weekly)_**
+
+## Weekly Status Report for Week 3, ending Monday, May 25th
+
+#### What have you accomplished this week (list specific items accomplished)?
+1. Posted daily Zulip checkins: May [19th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197997245), [20th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/198139494), [21st](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/198257803), [22nd](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/198394231), [23rd](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/198509565), [24th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/198553998), [25th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/198709852)
+1. Attended Isabel’s office hour, Tue, May 19th
+1. Created [test-schema branch](https://github.com/mtreacy002/bridge-in-tech-backend/tree/test-schema) on forked repo and posted update on [issue#19](https://github.com/anitab-org/bridge-in-tech-backend/issues/19#issuecomment-630810898)
+1. Helped QA with testing on datetime.utcnow() [issue#556](https://github.com/anitab-org/mentorship-backend/pull/556#issuecomment-631389608) mentorship-backend
+1. Attended [BIT Team Weekly Meeting May 20th AEST](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.4bu4dbjby60w)
+1. Updated [issue#10](https://github.com/anitab-org/bridge-in-tech-backend/issues/10#issuecomment-631705821) on App Flow and [issue#13](https://github.com/anitab-org/bridge-in-tech-backend/issues/13#issuecomment-631703192) on Entity Association Model as per discussion on BIT Team Weekly meeting above
+1. Started test-alembic branch on forked repo bridge-in-tech-backend to support flask migration
+1. Participated in [Zulip discussion](https://anitab-org.zulipchat.com/#narrow/stream/216325-quality-assurance/topic/QA.20Open.20Sessions/near/198170580) on PR review workflow
+1. Participated in [Zulip discussion](https://anitab-org.zulipchat.com/#narrow/stream/216325-quality-assurance/topic/PR.20that.20needs.20Testing/near/198431220) on PR needs testing
+1. Attended [1:1 Meeting with Isabel, Saturday, May 23rd AEST](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.emaamw70pwra)
+1. Attended [2:1 meeting with Foong and Ramit, May 24th AEST](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.b3kio8a4k6t4)
+1. Tested Project architecture for bit schema with options on 2APIs+2DBs and 2APIs and 1DB (posted update on [issue#19](https://github.com/anitab-org/bridge-in-tech-backend/issues/19#issuecomment-633391418))
+1. Created flask-migration alembic script ([posted on issue#19](https://github.com/anitab-org/bridge-in-tech-backend/issues/19#issuecomment-633767560))
+1. Updated Register ([issue#2](https://github.com/anitab-org/bridge-in-tech-web/issues/2#issuecomment-633738115)) and Login ([issue#3](https://github.com/anitab-org/bridge-in-tech-web/issues/3#issuecomment-633738386)) mockups on bridge-in-tech-web repo
+
+
+
+#### What issues or roadblocks have you encountered this week?
+* Setting up backup workstation on Windows facing issues because of Windows 10 update (version 1903). It kills the audio (speaker/mic) and ethernet network adapter. Currently put on hold until a more steady version comes out.
+
+#### Have they been resolved, and if so, how?
+* Not applicable. Status: On hold
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Mentorship System schema needs to be updated to accommodate BridgeInTech schema to achieve project architecture 2 APIs (MS + BIT APIs) with 1 database (postgresql).
+
+#### Is further assistance necessary to resolve existing issues?
+* on going discussion with mentors to decide the direction of the project architecture, plus support to handle database migration from Mentorship System side.
+
+#### What do you plan to accomplish next week?
+* Start backend dev
+
+#### How does your progress compare to your project schedule?
+* This week need to finalize MVP, project requirements and prototype for front end; API endpoints (including errors handling) and project architecture (including database migration) for backend. 🤔 🤔 🤔 
+
+#### Blog post for Week 1: **Not Applicable**
+
+
 ## Weekly Status Report for Week 2, ending Monday, May 18th
 #### What have you accomplished this week (list specific items accomplished)?
 1. Posted daily Zulip checkins: May [12th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197202781), [13th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197361469), [14th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197475753), [15th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197631025), [16th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197755048), [17th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197820164), [18th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/197870780)
@@ -68,7 +110,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 #### How does your progress compare to your project schedule?
 Only one week left to finalize project and backend overviews before moving to frontend overview.... Not looking good? 🤔 
 
-#### Blog post for Week 2: Not Applicable
+#### Blog post for Week 2: **Not Applicable**
 
 
 ## Weekly Status Report for Week 1, ending Monday, May 11th
