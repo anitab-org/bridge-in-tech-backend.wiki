@@ -1,6 +1,6 @@
 # Maya Treacy
 
-I will be working on backend and frontend of Bridge-In-Tech application. My mentors are [Foong Min Wong](https://github.com/foongminwong), [Ramit Sawhney](https://github.com/ramitsawhney27) and [Isabel Costa](https://github.com/isabelcosta). Isabel is also the project manager of this project.
+I will be working on backend and frontend of Bridge-In-Tech application. My mentors are [Foong Min Wong](https://github.com/foongminwong), [Ramit Sawhney](https://github.com/ramitsawhney27), [Meenakshi Dhanani](https://github.com/meenakshi-dhanani), and [Isabel Costa](https://github.com/isabelcosta). Isabel is also the project manager of this project.
 
 
 ## Work Hours
@@ -13,7 +13,7 @@ I will be working on backend and frontend of Bridge-In-Tech application. My ment
 | Wednesday | 08:00AM - 04:00PM | Scrum Check-In (08:00AM), Weekly BIT Project Meeting (11:00PM) | Zulip, Hangout |
 | Thursday | 08:00AM - 04:00PM | ---- | Zulip |
 | Friday | 08:00AM - 04:00PM | Scrum Check-In (08:00AM)| Zulip, Hangout | 
-| Saturday | 08:00AM - 04:00PM | Weekly GSoC Happy Hour (12:30AM), Weekly 1:1 with Isabel (08:00PM), Weekly Team Building (11:00PM) | Zulip, Zoom, Hangout |
+| Saturday | 08:00AM - 04:00PM | Weekly GSoC Happy Hour (12:30AM), Weekly 1:1 with Isabel (08:00PM), Weekly 1:1 with Meenakshi (10:30PM) | Zulip, Hangout |
 | Sunday | 08:00AM - 04:00PM | Weekly 2:1 Meeting with Foong and Ramit (11:00PM) | Zulip, Hangout |
 
 
@@ -29,6 +29,42 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 
 **_(The next section is going to be updated weekly)_**
+
+## **_Weekly Report Templates_**
+## Weekly Status Report for Week Week 4, ending Monday, June 1st
+
+#### What have you accomplished this week (list specific items accomplished)?
+
+1. Posted daily Zulip checkins: May [26th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/198709852), [27th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/198839213), [28th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/198973967), [29th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/199099450), [30th](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/199222359), [31st](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/199278364), June [1st](https://anitab-org.zulipchat.com/#narrow/stream/237640-checkins/topic/Maya.20-.20GSoC20.20Student/near/199327179)
+1. Worked on High-fidelity mockups: [Homepage](https://github.com/anitab-org/bridge-in-tech-web/issues/4), [User Profile](https://github.com/anitab-org/bridge-in-tech-web/issues/5), [Organization Profile](https://github.com/anitab-org/bridge-in-tech-web/issues/5) and their potential reusable components
+1. Participated in discussion on [PR#687 mentorship-android](https://github.com/anitab-org/mentorship-android/pull/687#discussion_r430770591), [issue#710](https://github.com/anitab-org/mentorship-android/issues/710#issuecomment-635025413) & [zulip](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system/topic/Common.20Input.20validations)
+1. Attended weekly meeting: [BIT - May 27th](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.uj7p49x423h), [1:1 with Isabel - May 30th](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.6kbiuyby4mf9), [1:1 with Meena](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.jpwvj4knd5ow), [2:1 with Foong and Ramit - May 31st](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.d4b2segckxwc)
+1. Worked on API endpoints and error handling for [Users, Organizations, Programs and Mentorship Relations](https://github.com/anitab-org/bridge-in-tech-backend/issues/15#issuecomment-635898029) services
+1. Worked on [PR#25 - creating and populating db schemas](https://github.com/anitab-org/bridge-in-tech-backend/pull/25)  
+1. Updated [Project Requirements](https://github.com/anitab-org/bridge-in-tech-backend/issues/11)
+
+
+#### What issues or roadblocks have you encountered this week?
+Nothing
+
+#### Have they been resolved, and if so, how?
+N/A
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+N/A
+
+#### Is further assistance necessary to resolve existing issues?
+N/A
+
+#### What do you plan to accomplish next week?
+1. Register functionality (backend and frontend)
+
+#### How does your progress compare to your project schedule?
+Ok
+
+#### Blog post for Week 1: NA
+
+
 
 ## Weekly Status Report for Week 3, ending Monday, May 25th
 
