@@ -31,6 +31,47 @@ I'm a final year student of Master of Information Technology at Monash Universit
 **_(The next section is going to be updated weekly)_**
 
 ## **_Weekly Report Templates_**
+## Weekly Status Report for Week Week 5, ending Friday, June 5th.
+
+#### What have you accomplished this week (list specific items accomplished)?
+1. Posted daily zulip and tri-weekly scrum checkins
+1. Updated [issue#11](https://github.com/anitab-org/bridge-in-tech-backend/issues/11) by adding Mentorship_Relations service
+1. Attended [2:1 meeting with Foong and Ramit, May 31st](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.d4b2segckxwc), [BIT weekly meeting, Jun 3rd](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit#heading=h.sjggge7halif)
+1. Discussed rules for password validation on [zulip](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech/topic/New.20Issues/near/199326463) and mentorship android [issue#710](https://github.com/anitab-org/mentorship-android/issues/710)
+1. Completed [issue#24](https://github.com/anitab-org/bridge-in-tech-backend/issues/24) and have achieved the followings:
+  * Added necessary files for dao, models and resources for Users Registration.
+  * Successfully registered user from BIT backend to MS API using Postman and BIT Swagger UI.
+  * Added Travis CI and test cases for basic setups
+1. Updated wiki with Weekly report [week 4](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy#weekly-status-report-for-week-week-4-ending-monday-june-1st)
+1. Completed [PR#10](https://github.com/anitab-org/bridge-in-tech-web/pull/10) (on [issue#9](https://github.com/anitab-org/bridge-in-tech-web/issues/9)) on Frontend Setup
+1. Modified [REST API endpoints and errors handling](https://github.com/anitab-org/bridge-in-tech-backend/issues/15#issuecomment-637889783) and created issues #623-#636 on mentorship-backend repo to report bug http error response codes.
+1. Created and helped contributor on [PR#620](https://github.com/anitab-org/mentorship-backend/pull/620)
+1. helped Meena mentor troubleshoot Zenhub Epics issue
+1. created 2 Epics for Backend Dev Setup and Frontend Dev Setup and place it of roadmap
+1. updated [Technical Discussion](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit?usp=sharing) and [Proposal Review](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit?usp=sharing) docs with new technical issues and removed duplicates
+
+#### What issues or roadblocks have you encountered this week?
+1. Unclear requirement on test cases and Travis CI
+
+#### Have they been resolved, and if so, how?
+1. Yes, through discussions with mentors
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+1. Creating test database on Travis build with multiple schema 
+
+#### Is further assistance necessary to resolve existing issues?
+1. Mentors approval on [PR#26 backend](https://github.com/anitab-org/bridge-in-tech-backend/pull/26).
+2. Support/guidance on how to create multiple schema during travis build or using 3rd party tools 
+
+#### What do you plan to accomplish next week?
+1. Login functionality (backend and frontend)
+
+#### How does your progress compare to your project schedule?
+Slightly behind but catching up
+
+#### Blog post for Week 5: [Week 1 Blog](https://medium.com/@mtreacy002/my-week-1-gsoc-2020-journey-with-anitab-org-d3689dc3bcfc?source=friends_link&sk=7a6f28e16c74b1c9cc38da854fada632)
+
+
 ## Weekly Status Report for Week Week 4, ending Monday, June 1st
 
 #### What have you accomplished this week (list specific items accomplished)?
@@ -62,7 +103,7 @@ N/A
 #### How does your progress compare to your project schedule?
 Ok
 
-#### Blog post for Week 1: NA
+#### Blog post for Week 4: NA
 
 
 
@@ -104,7 +145,7 @@ Ok
 #### How does your progress compare to your project schedule?
 * This week need to finalize MVP, project requirements and prototype for front end; API endpoints (including errors handling) and project architecture (including database migration) for backend. 🤔 🤔 🤔 
 
-#### Blog post for Week 1: **Not Applicable**
+#### Blog post for Week 3: **Not Applicable**
 
 
 ## Weekly Status Report for Week 2, ending Monday, May 18th
