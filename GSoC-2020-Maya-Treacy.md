@@ -30,8 +30,52 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 **_(The next section is going to be updated weekly)_**
 
-## **_Weekly Report Templates_**
-## Weekly Status Report for Week Week 5, ending Friday, June 5th.
+## Weekly Status Report for Week 6, ending Friday, June 12th.
+
+#### What have you accomplished this week (list specific items accomplished)?
+1. combined tasks for [issue#19](https://github.com/anitab-org/bridge-in-tech-backend/issues/19) (that is now closed) into [issue#24](https://github.com/anitab-org/bridge-in-tech-backend/issues/24) as suggested by Isabel
+1. wrote test cases for basic setup and add travis config file ([PR#26](https://github.com/anitab-org/bridge-in-tech-backend/pull/26))
+1. added pylint and pylint-flask as dependencies and .pylintrc for linting test code quality (PR#26)
+1. attended 1:1 meeting with Isabel, 1:1 meeting with Meena, 3:1 meeting with mentors, Student onboarding session, BIT weekly meeting and catch-up session with Meena.
+1. fix bug POST /register error handling on BIT side (PR#26)
+1. pushed updates (wip) on Register UI [PR#15](https://github.com/anitab-org/bridge-in-tech-web/pull/15). Have achieved the followings:
+  * form fields look and feel/interaction plus client-side validation (matched to MS backend server validation)
+  * Refactored form from withFormik() to useFormikContext() as requested by Meena
+  * Troubleshoot CORS issue when sending POST/register request running all servers locally and shared the fix with others on [Zulip](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech/topic/Troubleshoot/near/200494292)
+  * successfully registered new user through BIT API using only needed data on UI Register form using Formik (useFormikContext) and Yup libraries.
+1. helped mentors setting up and troubleshoot backend dev environment ([started on zulip](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech/topic/Get.20started/near/200030031))
+1. participated in discussion on db design ([zulip](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech/topic/New.20Issues/near/200036567))
+1. Helped Meena Mentor locate new user on MS database on Catch-up session
+1. Reviewed and shared feedback on the need for  [issue#714](https://github.com/anitab-org/mentorship-android/issues/714) mentorship-android as requested by contributor (Priyansh Kedia). 
+1. Worked on refactoring code base to not use Formik and Yup libraries.
+1. Participated in discussion on [Heroku pipeline in MS production](https://github.com/anitab-org/mentorship-backend/pull/640)
+
+#### What issues or roadblocks have you encountered this week?
+1. Always trying different approaches on React (Class vs functional components, React hooks, libraries vs no libraries, etc). Need to find the one fit for the project
+
+#### Have they been resolved, and if so, how?
+1. No. Still looking for relevant links that can help with the required tasks (sending partial data as payload for Http API request and error handlings with react hook/functional components without using any other libraries) 
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+1. As mentioned above. Steps taken so far: Successfully register new user using the workaround:
+  * using libraries (Formik and Yup)
+  * placing only needed attributes on UI form
+
+#### Is further assistance necessary to resolve existing issues?
+1. Mentors support on finding relevant guidelines to the required task
+
+#### What do you plan to accomplish next week?
+1. Sending partial data as payload so UI can have extra required features (toggle password visibility, confirm password field and `Both` radio button) without adding them to payload.
+1. refactor code base to not use any libraries as suggested by Meena mentor
+1. deal with error handling to show responses to user on UI.
+1. Login functionality (backend and frontend)
+
+#### How does your progress compare to your project schedule?
+Not looking good
+
+#### Blog post for Week 6: **eta Monday, May 15th**
+
+## Weekly Status Report for Week 5, ending Friday, June 5th.
 
 #### What have you accomplished this week (list specific items accomplished)?
 1. Posted daily zulip and tri-weekly scrum checkins
