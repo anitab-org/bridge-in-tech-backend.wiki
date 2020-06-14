@@ -4,7 +4,7 @@
 
 ##### Documentation
 * Development
-  * [BIT test-schema](https://github.com/mtreacy002/bridge-in-tech-backend/tree/test-schema)
+  * [BIT development environment setup instructions](https://github.com/anitab-org/bridge-in-tech-backend/wiki/BIT-development-environment-setup)
 * Work-In-Progress
   * [Community Bonding - Proposal Review](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit)
   * [Technical Discussions](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit)
