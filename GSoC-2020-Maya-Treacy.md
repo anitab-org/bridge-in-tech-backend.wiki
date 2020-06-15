@@ -73,7 +73,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 #### How does your progress compare to your project schedule?
 Not looking good
 
-#### Blog post for Week 6: **eta Monday, May 15th**
+#### Blog post for Week 6: [Week 2 GSoC20 Medium blog](https://medium.com/@mtreacy002/my-week-2-gsoc-2020-with-anitab-org-c8ca9928f0de?sk=ec29046f6815dd1d3ad208b0017650ec)
 
 ## Weekly Status Report for Week 5, ending Friday, June 5th.
 
