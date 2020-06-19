@@ -35,7 +35,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 #### What have you accomplished this week (list specific items accomplished)?
 1. attended 1:1 meeting with Isabel, 1:1 meeting with Meena, 1:1 with Foong, 3:1 meeting with mentors, BIT weekly meeting and dropped by at Isabel’s office hour. 
 1. Completed[PR#18](https://github.com/anitab-org/bridge-in-tech-web/pull/18) Register UI and functionality, also closed/replaced [PR#15](https://github.com/anitab-org/bridge-in-tech-web/pull/15)
-1. [Updated BIT Backend Development Setup Instructions WIKI] and posted on [Zulip](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech/topic/Documentation/near/200814702)
+1. [Updated BIT Backend Development Setup Instructions WIKI](https://github.com/anitab-org/bridge-in-tech-backend/wiki/BIT-development-environment-setup) and posted on [Zulip](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech/topic/Documentation/near/200814702)
 1. Opened `First timers only` issues on BIT backend:
     * [issue#53](https://github.com/anitab-org/bridge-in-tech-backend/issues/53) add missing images to BIT backend Dev Env setup instructions wiki
     * [issue#55](https://github.com/anitab-org/bridge-in-tech-backend/issues/55) add link to BIT Backend Dev Env Setup Instructions Wiki inside README.md
