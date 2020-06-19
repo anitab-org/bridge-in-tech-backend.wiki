@@ -30,6 +30,49 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 **_(The next section is going to be updated weekly)_**
 
+## Weekly Status Report for Week 7, ending Friday, June 19th.
+
+#### What have you accomplished this week (list specific items accomplished)?
+1. attended 1:1 meeting with Isabel, 1:1 meeting with Meena, 1:1 with Foong, 3:1 meeting with mentors, BIT weekly meeting and dropped by at Isabel’s office hour. 
+1. Completed[PR#18](https://github.com/anitab-org/bridge-in-tech-web/pull/18) Register UI and functionality, also closed/replaced [PR#15](https://github.com/anitab-org/bridge-in-tech-web/pull/15)
+1. [Updated BIT Backend Development Setup Instructions WIKI] and posted on [Zulip](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech/topic/Documentation/near/200814702)
+1. Opened `First timers only` issues on BIT backend:
+    * [issue#53](https://github.com/anitab-org/bridge-in-tech-backend/issues/53) add missing images to BIT backend Dev Env setup instructions wiki
+    * [issue#55](https://github.com/anitab-org/bridge-in-tech-backend/issues/55) add link to BIT Backend Dev Env Setup Instructions Wiki inside README.md
+1. Posted [Week 2 GSoC journey](https://medium.com/@mtreacy002/my-week-2-gsoc-2020-with-anitab-org-c8ca9928f0de?source=friends_link&sk=ec29046f6815dd1d3ad208b0017650ec) on Medium
+1. Started learning React testing library to help write test cases for Register UI.
+1. Reviewed [PR#16 BIT frontend](https://github.com/anitab-org/bridge-in-tech-web/pull/21) on removing .vscode from BIT repo
+1. Pushed [PR#22](https://github.com/anitab-org/bridge-in-tech-web/pull/22) frontend on travis ci
+1. Opened [issue#20]https://github.com/anitab-org/bridge-in-tech-web/issues/20) frontend and start working on Register UI test cases
+1. Opened [issue#54](https://github.com/anitab-org/bridge-in-tech-backend/issues/54) and completed [PR#59](https://github.com/anitab-org/bridge-in-tech-backend/pull/59) backend for Register user test cases
+1. Opened [issue#57](https://github.com/anitab-org/bridge-in-tech-backend/issues/57) and pushed [PR#58](https://github.com/anitab-org/bridge-in-tech-backend/pull/58) to add BIT backend setup env .md into .github folder
+1. Reviewed [PR#56](https://github.com/anitab-org/bridge-in-tech-backend/pull/56) backend on adding link to Wiki BIT setup instructions on README
+1. Reviewed [PR#645 Mentorship System backend](https://github.com/anitab-org/mentorship-backend/pull/645) on CORS related issue
+1. Troubleshoot Travis-build related to postgres second schema
+
+#### What issues or roadblocks have you encountered this week?
+* Troubleshoot Travis build caused by second schema bitschema in postgre database
+* Learning Mocking API call using unittest.mock for the first time
+
+#### Have they been resolved, and if so, how?
+* Mocking API is solved. [PR#59](https://github.com/anitab-org/bridge-in-tech-backend/pull/59) submitted
+* Travis fail build is wip. 
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* I have discussed and applied potential solution advised by Ramit mentor which were adding environment credentials to travis environment and adding `set search_path to...` command to travis script, but still unable to resolve the issue.  
+
+#### Is further assistance necessary to resolve existing issues?
+* Need mentor to help with alternative troubleshoot or approval to change database structure from having 2 different schemas (BIT - bitschema and MS - public schema) to just using one schema for BIT and MS which is public schema.
+
+#### What do you plan to accomplish next week?
+* Login background and UI functionality with API consumption.
+
+#### How does your progress compare to your project schedule?
+* still catching up
+
+#### Blog post for Week 7: **eta Monday 22 Jun**
+
+
 ## Weekly Status Report for Week 6, ending Friday, June 12th.
 
 #### What have you accomplished this week (list specific items accomplished)?
