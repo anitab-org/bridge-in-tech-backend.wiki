@@ -30,6 +30,37 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 **_(The next section is going to be updated weekly)_**
 
+## Weekly Status Report for Week 8, ending Friday, June 26th.
+
+#### What have you accomplished this week (list specific items accomplished)?
+1. Completed Register UI Mocking API tests [PR#24](https://github.com/anitab-org/bridge-in-tech-web/pull/24) and responded to mentor's feedback
+1. Completed Login frontend UI and test cases ([PR#26](https://github.com/anitab-org/bridge-in-tech-web/pull/26)) and responded to mentor's feedback  
+1. Completed Login backend [PR#60](https://github.com/anitab-org/bridge-in-tech-backend/pull/60) and responded to mentors' feedback
+1. Successfully resolved Travis CI backend failed build related to postgresql with the help of Meena mentor
+1. Modified [PR#59](https://github.com/anitab-org/bridge-in-tech-backend/pull/59) Register test cases as per mentors' feedback
+1. Attended Meena’s office hour and catch-up sessions, 1:1 meeting with Isabel, 1:1 meeting with Meena, BIT weekly meeting.
+1. Pushed namedtuple decorator [PR#65](https://github.com/anitab-org/bridge-in-tech-backend/pull/65) and modified register tests.
+1. Pushed WIP [PR#67](https://github.com/anitab-org/bridge-in-tech-backend/pull/67) User Login API test cases.
+
+#### What issues or roadblocks have you encountered this week?
+* Masking http response errors from MS API 
+* Learning protected page and persistence JWT token on React frontend
+
+#### Have they been resolved, and if so, how?
+* Masking some Http error code from MS API - gradually. Some PRs got approved and merged, some still outstanding.
+
+#### Is further assistance necessary to resolve existing issues?
+* Not at the moment
+
+#### What do you plan to accomplish next week?
+* Protected pages and persistence JWT on React UI
+* GET /user API endpoint backend
+
+#### How does your progress compare to your project schedule?
+* Better then last week
+
+#### Blog post for Week 8: **eta by Monday, Jun 29th**
+
 ## Weekly Status Report for Week 7, ending Friday, June 19th.
 
 #### What have you accomplished this week (list specific items accomplished)?
@@ -43,7 +74,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 1. Started learning React testing library to help write test cases for Register UI.
 1. Reviewed [PR#16 BIT frontend](https://github.com/anitab-org/bridge-in-tech-web/pull/21) on removing .vscode from BIT repo
 1. Pushed [PR#22](https://github.com/anitab-org/bridge-in-tech-web/pull/22) frontend on travis ci
-1. Opened [issue#20]https://github.com/anitab-org/bridge-in-tech-web/issues/20) frontend and start working on Register UI test cases
+1. Opened [issue#20](https://github.com/anitab-org/bridge-in-tech-web/issues/20) frontend and start working on Register UI test cases
 1. Opened [issue#54](https://github.com/anitab-org/bridge-in-tech-backend/issues/54) and completed [PR#59](https://github.com/anitab-org/bridge-in-tech-backend/pull/59) backend for Register user test cases
 1. Opened [issue#57](https://github.com/anitab-org/bridge-in-tech-backend/issues/57) and pushed [PR#58](https://github.com/anitab-org/bridge-in-tech-backend/pull/58) to add BIT backend setup env .md into .github folder
 1. Reviewed [PR#56](https://github.com/anitab-org/bridge-in-tech-backend/pull/56) backend on adding link to Wiki BIT setup instructions on README
