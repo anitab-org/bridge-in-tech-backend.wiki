@@ -30,6 +30,37 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 **_(The next section is going to be updated weekly)_**
 
+## Weekly Status Report for Week 9, ending Friday, Jul 3rd.
+
+#### What have you accomplished this week (list specific items accomplished)?
+1. Split Medium blog post Week 3 into 2
+1. Attended 1:1 meeting with Isabel and office hour, Foong office hour, 3:1 meeting with Mentors, BIT Weekly meeting
+1. Successfully troubleshoot bug on [PR#67](https://github.com/anitab-org/bridge-in-tech-backend/pull/67) and pushed the changes
+1. Maintained and synced integrity of git histories across 4 interdependent backend PRs ([#59](https://github.com/anitab-org/bridge-in-tech-backend/pull/59), [#60](https://github.com/anitab-org/bridge-in-tech-backend/pull/60), [#65](https://github.com/anitab-org/bridge-in-tech-backend/pull/65), [#67](https://github.com/anitab-org/bridge-in-tech-backend/pull/67))
+1. Posted [week 4 medium blog](https://medium.com/anitab-org-open-source/how-i-managed-to-not-mess-up-my-git-history-thanks-to-git-pull-rebase-fed452c661f0?source=friends_link&sk=e1f05ca4aec8265d26a5f05e2be545f0)
+1. Learned about persisting token in localStorage vs cookies, protected page, create and use React Context, withRouter React (and more...)
+1. Participated in discussion on CORS Allow-Control-Allow-Origin wildcard [PR#645](https://github.com/anitab-org/mentorship-backend/pull/645#issuecomment-651008347) Mentorship System backend
+1. Completed frontend protected page, storing logged-in user details using cookies, toggle Register-Login/Logout Navbar, pushed code changes to [PR#34](https://github.com/anitab-org/bridge-in-tech-web/pull/34) frontend and responded to mentor's feedback.
+
+#### What issues or roadblocks have you encountered this week?
+* Finding resources that matches the project needs. Too many things to learn at once but was not sure where to start from.
+
+#### Have they been resolved, and if so, how?
+* Yes, by breaking down task to mini tasks and approached them systematically one step at a time.
+
+#### Is further assistance necessary to resolve existing issues?
+* Nope.
+
+#### What do you plan to accomplish next week?
+* Move on to the next task, User's profile functionality
+ 
+#### How does your progress compare to your project schedule?
+* Not too bad
+
+#### Blog post for Week 8: **eta by Monday Jul 6th**
+
+
+
 ## Weekly Status Report for Week 8, ending Friday, June 26th.
 
 #### What have you accomplished this week (list specific items accomplished)?
@@ -59,7 +90,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 #### How does your progress compare to your project schedule?
 * Better then last week
 
-#### Blog post for Week 8: **eta by Monday, Jun 29th**
+#### Blog post for Week 8: [Week 4 Medium blog](https://medium.com/anitab-org-open-source/how-i-managed-to-not-mess-up-my-git-history-thanks-to-git-pull-rebase-fed452c661f0?source=friends_link&sk=e1f05ca4aec8265d26a5f05e2be545f0)
 
 ## Weekly Status Report for Week 7, ending Friday, June 19th.
 
