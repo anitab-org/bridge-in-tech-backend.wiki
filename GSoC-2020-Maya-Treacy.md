@@ -30,6 +30,25 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 **_(The next section is going to be updated weekly)_**
 
+## Weekly Status Report for Week 10, ending Friday, Jul 10th.
+
+#### What have you accomplished this week (list specific items accomplished)?
+1. Posted Medium blog week 5
+1. Updated Wiki report week 5
+1. Troubleshoot alternative solution for protected page with Meena Mentor
+1. Attended few catch up sessions with Meena mentor, 1:1 with Isabel, Meena and BIT weekly meeting
+1. Created issue [#72](https://github.com/anitab-org/bridge-in-tech-backend/issues/72) GET/user/personal_details as sub-issue of issue [#63](https://github.com/anitab-org/bridge-in-tech-backend/issues/63) GET /user profile and Updated [PR#71](https://github.com/anitab-org/bridge-in-tech-backend/pull/71) backend to GET /user/personal_details api endpoint and test cases
+1. Reviewed and merged alternative solution for protected page by Meena mentor and pulled it onto main PR’s branch ([PR#34](https://github.com/anitab-org/bridge-in-tech-web/pull/34)) frontend
+1. Created backend issue [#73](https://github.com/anitab-org/bridge-in-tech-backend/issues/73) Update personal details as sub-issue of issue [#62](https://github.com/anitab-org/bridge-in-tech-backend/issues/62) Update user profile and pushed [PR#74](https://github.com/anitab-org/bridge-in-tech-backend/pull/74)
+1. Deployed Heroku [BIT](https://github.com/mtreacy002/bridge-in-tech-backend/tree/Heroku-test-update) and [MS](https://github.com/mtreacy002/mentorship-backend/tree/heroku-ms-bitschema-server) server so the app can be tested without running server locally
+
+#### What issues or roadblocks have you encountered this week?
+None
+
+#### Have they been resolved, and if so, how?
+NA
+
+
 ## Weekly Status Report for Week 9, ending Friday, Jul 3rd.
 
 #### What have you accomplished this week (list specific items accomplished)?
