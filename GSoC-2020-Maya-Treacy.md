@@ -48,6 +48,17 @@ None
 #### Have they been resolved, and if so, how?
 NA
 
+#### Is further assistance necessary to resolve existing issues?
+NA
+
+#### What do you plan to accomplish next week?
+* Complete User Profile backend and frontend (POST/GET/PUT/DELETE /user/personal_details, /user/additional_information, /user/personal_background api enpoint, UI, and their tests cases)
+
+#### How does your progress compare to your project schedule?
+* OK
+
+#### Blog post for Week 10: **eta Monday, Jul 13th**  
+
 
 ## Weekly Status Report for Week 9, ending Friday, Jul 3rd.
 
@@ -76,7 +87,7 @@ NA
 #### How does your progress compare to your project schedule?
 * Not too bad
 
-#### Blog post for Week 8: **eta by Monday Jul 6th**
+#### Blog post for Week 9: [Week 5 Medium Blog](https://medium.com/@mtreacy002/quick-refactoring-with-python-decorator-b7437076c95?sk=81d90b180cd0053966e062bc65bd3588)
 
 
 
