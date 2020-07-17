@@ -30,7 +30,7 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 **_(The next section is going to be updated weekly)_**
 
-## Weekly Status Report for Week 11, ending Friday, Jul 17th. **DRAFT**
+## Weekly Status Report for Week 11, ending Friday, Jul 17th.
 
 #### What have you accomplished this week (list specific items accomplished)?
 1. Worked on and pushed [PR#37](https://github.com/anitab-org/bridge-in-tech-web/pull/37) frontend for creating navbar submenu task
@@ -48,7 +48,22 @@ I'm a final year student of Master of Information Technology at Monash Universit
 1. Worked on and pushed [PR#87](https://github.com/anitab-org/bridge-in-tech-backend/pull/87#) backend for PUT /user/personal_background api endpoint and tests
 1. Worked on and pushed [PR#40](https://github.com/anitab-org/bridge-in-tech-web/pull/40) frontend for Viewing user’s Additional Information page
 
+#### What issues or roadblocks have you encountered this week?
+None
 
+#### Have they been resolved, and if so, how?
+NA
+
+#### Is further assistance necessary to resolve existing issues?
+NA
+
+#### What do you plan to accomplish next week?
+* Complete User Profile backend and frontend (POST/GET/PUT/DELETE /user/personal_details, /user/additional_information, /user/personal_background api enpoint, UI, and their tests cases)
+
+#### How does your progress compare to your project schedule?
+* OK
+
+#### Blog post for Week 10: **eta Monday, Jul 19th**  
 
 
 ## Weekly Status Report for Week 10, ending Friday, Jul 10th.
@@ -73,12 +88,12 @@ NA
 NA
 
 #### What do you plan to accomplish next week?
-* Complete User Profile backend and frontend (POST/GET/PUT/DELETE /user/personal_details, /user/additional_information, /user/personal_background api enpoint, UI, and their tests cases)
+* Complete the remaining of User Profile backend and frontend (DELETE /user/personal_details, /user/additional_information, /user/personal_background api enpoint, UI, and their tests cases)
 
 #### How does your progress compare to your project schedule?
 * OK
 
-#### Blog post for Week 10: **eta Monday, Jul 13th**  
+#### Blog post for Week 10: [Week 6 Medium Blog](https://medium.com/@mtreacy002/protected-page-with-reactjs-ff2a14a8a87f?sk=33dad14d154638148f50838ff2f84975) 
 
 
 ## Weekly Status Report for Week 9, ending Friday, Jul 3rd.
