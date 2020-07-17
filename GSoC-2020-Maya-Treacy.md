@@ -30,6 +30,27 @@ I'm a final year student of Master of Information Technology at Monash Universit
 
 **_(The next section is going to be updated weekly)_**
 
+## Weekly Status Report for Week 11, ending Friday, Jul 17th. **DRAFT**
+
+#### What have you accomplished this week (list specific items accomplished)?
+1. Worked on and pushed [PR#37](https://github.com/anitab-org/bridge-in-tech-web/pull/37) frontend for creating navbar submenu task
+1. Worked on and pushed [PR#38](https://github.com/anitab-org/bridge-in-tech-web/pull/38) frontend for View personal details functionality
+1. Worked on [issue#76](https://github.com/anitab-org/bridge-in-tech-backend/issues/76) backend for POST/GET /user/additional_info functionality
+1. Attended 1:1 with Isabel and Meena as well as BIT weekly meeting
+1. Worked on and pushed [PR#77](https://github.com/anitab-org/bridge-in-tech-backend/pull/77) backend for POST and GET /user/additional_info functionality
+1. Posted Week 6 Medium Blog 
+1. Worked on and pushed [PR#79](https://github.com/anitab-org/bridge-in-tech-backend/pull/79) backend for test cases for POST and GET /user/additional_info functionality
+1. Resolve merge conflicts on open PRs backend and frontend
+1. Worked on [issue#667](https://github.com/anitab-org/mentorship-backend/issues/667) and pushed [PR#668](https://github.com/anitab-org/mentorship-backend/pull/668) Mentorship System backend to support MS - BIT integration with target architecture 2 REST APIs and 1 database
+1. Worked on and pushed [PR#81](https://github.com/anitab-org/bridge-in-tech-backend/pull/81) backend for PUT /user/additional_info api endpoints and test cases
+1. Worked on and pushed [PR#83](https://github.com/anitab-org/bridge-in-tech-backend/pull/83) backend for POST and GET /user/personal_background api endpoints
+1. Worked on and pushed [PR#85](https://github.com/anitab-org/bridge-in-tech-backend/pull/85) backend, the test cases for POST and GET /user/personal_background api endpoints
+1. Worked on and pushed [PR#87](https://github.com/anitab-org/bridge-in-tech-backend/pull/87#) backend for PUT /user/personal_background api endpoint and tests
+1. Worked on and pushed [PR#40](https://github.com/anitab-org/bridge-in-tech-web/pull/40) frontend for Viewing user’s Additional Information page
+
+
+
+
 ## Weekly Status Report for Week 10, ending Friday, Jul 10th.
 
 #### What have you accomplished this week (list specific items accomplished)?
