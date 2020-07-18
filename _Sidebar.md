@@ -4,7 +4,7 @@
 
 ##### Documentation
 * Development
-  * [BIT development environment setup instructions](https://github.com/anitab-org/bridge-in-tech-backend/wiki/BIT-development-environment-setup)
+  * [BIT backend development environment setup instructions](https://github.com/anitab-org/bridge-in-tech-backend/wiki/BIT-development-environment-setup)
   * [BIT Heroku Swagger UI server](https://bridgeintech-bit-heroku-psql.herokuapp.com)
 * Work-In-Progress
   * [Community Bonding - Proposal Review](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit)
