@@ -35,6 +35,6 @@ $ git remote -v
 origin  https://github.com/YOUR_GITHUB_USER_NAME/bridge-in-tech-backend (fetch)
 origin  https://github.com/YOUR_GITHUB_USER_NAME/bridge-in-tech-backend (push)
 upstream        https://github.com/anitab-org/bridge-in-tech-backend.git (fetch)
-upstream        https://github.com/anitab-org/bridge-in-tech-backendd.git (push)
+upstream        https://github.com/anitab-org/bridge-in-tech-backend.git (push)
 ```
 
