@@ -4,7 +4,7 @@ Hello Newcomer, here are some tips to help you get started contributing to this 
 
 Here's what you can do to know more about the project:
 
-* Read Documentation available on [GitHub Wiki](https://github.com/anitab-org/bridge-in-tech-backend/wiki) and [README]();
+* Read Documentation available on [GitHub Wiki](https://github.com/anitab-org/bridge-in-tech-backend/wiki) and [README](https://github.com/anitab-org/bridge-in-tech-backend);
 * You can join the [#bridge-in-tech](https://anitab-org.zulipchat.com/#narrow/stream/237630-bridge-in-tech) channel on [AnitaB.org Open Source Zulip](https://anitab-org.zulipchat.com), to see or participate in the project's discussion;
 * You can browse the code on GitHub or even on your workspace after [cloning it](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Fork,-Clone-&-Remote#clone).
 
