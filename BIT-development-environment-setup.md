@@ -65,10 +65,10 @@ you should see the following
 <img width="971" alt="Screen Shot 2020-06-28 at 2 56 28 pm" src="https://user-images.githubusercontent.com/29667122/85938323-92858400-b94f-11ea-803b-cf2cea70d94f.png">
 
 1. Run the next command to show the existing search_path
-> $ psql -c 'show search_path;' -U postgres -d bit_schema_test
+> $ psql -c 'show search_path;' -U postgres -d bit_schema
 
 2. Then run this command to set new search_path to both bitschema and public
-> psql -c "ALTER DATABASE bit_schema_test SET search_path TO bitschema,public;" -U postgres -d bit_schema
+> psql -c "ALTER DATABASE bit_schema SET search_path TO bitschema,public;" -U postgres -d bit_schema
 
 3. Finally, run the same command on step 2 to check if the new path has been set
 
@@ -78,6 +78,42 @@ Now when you run the application using `python run.py` from the terminal, you sh
 
 <img width="647" alt="Screen Shot 2020-07-15 at 5 39 46 pm" src="https://user-images.githubusercontent.com/29667122/87517460-38f8b580-c6c2-11ea-9bfb-a0117f0ee848.png">
 
+## 7th, Create the `.env` file using `.env.template`
+Update the values of corresponding environment variables or make sure you exported the following [environment variables - tba]():
+
+```
+export FLASK_ENVIRONMENT_CONFIG = <dev-or-test-or-prod>
+export SECRET_KEY = <your-secret-key>
+export SECURITY_PASSWORD_SALT = <your-security-password-salt>
+export MAIL_DEFAULT_SENDER = <mail-default-sender>
+export MAIL_SERVER = <mail-server>
+export APP_MAIL_USERNAME = <app-mail-username>
+export APP_MAIL_PASSWORD = <app-mail-password>
+export MOCK_EMAIL = <True-or-False>
+export FLASK_APP=run.py
+```
+
+If you're testing any environment other than "local", then you have to also set these other variables:
+
+```
+export DB_TYPE=postgresql
+export DB_USERNAME= <db-username>
+export DB_PASSWORD= <db-password>
+export DB_ENDPOINT= <db-endpoint>
+export DB_NAME=bit_schema
+export DB_TEST_NAME=bit_schema_test
+```
+
+Run the app: `python run.py`
+
+Navigate to `http://localhost:5000` in your browser
+
+When you are done using the app, deactivate the virtual environment: `deactivate`
+
+## 8th, Run unittest
+To run the unitests run the following command in the terminal (while the virtual environment is activated):
+
+`python -m unittest discover tests`
 
 That's it. Happy hacking 👌
 
