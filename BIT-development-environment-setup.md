@@ -128,7 +128,7 @@ Follow the rest of the setup instructions (providing the environment credentials
 **---**
 
 Now you have setup the BIT and MS backend servers which connected to one postgresql database.
-You can run both BIT and MS backend servers and try create and login as a new user.
+You can run both BIT and MS backend servers and try the application starting with creating then login as a new user.
 
 That's it. Happy hacking 👌
 
