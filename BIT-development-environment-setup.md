@@ -115,6 +115,21 @@ To run the unitests run the following command in the terminal (while the virtual
 
 `python -m unittest discover tests`
 
+## 9th, Connect to MS-for-BIT backend server
+**IMPORTANT!!! For BIT project, you need to run a BIT version of MS backend server (at least until BIT and MS backend are fully integrated)**. 
+Setup MS-for-BIT server by following the setup instruction for Mentorship Backend [here](https://github.com/anitab-org/mentorship-backend) but using the code base from Maya Treacy's fork repository [ms-backend-server](https://github.com/mtreacy002/mentorship-backend/tree/ms-backend-server) branch. To do this, run the following codes on the terminal after you fork and clone the MS backend repository:
+```quote
+$ git checkout -b bit-ms-backend-server develop
+$ git pull https://github.com/mtreacy002/mentorship-backend.git ms-backend-server
+```
+
+Follow the rest of the setup instructions (providing the environment credentials) mentioned on the [MS README Run app section](https://github.com/anitab-org/mentorship-backend). Note Notice that since BIT already occupies **port 5000** of your localhost, the MS server is set to run on **port 4000** for this BridgeInTech project.
+
+**---**
+
+Now you have setup the BIT and MS backend servers which connected to one postgresql database.
+You can run both BIT and MS backend servers and try create and login as a new user.
+
 That's it. Happy hacking 👌
 
 
