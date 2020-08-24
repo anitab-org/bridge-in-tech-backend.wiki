@@ -79,7 +79,7 @@ Now when you run the application using `python run.py` from the terminal, you sh
 <img width="647" alt="Screen Shot 2020-07-15 at 5 39 46 pm" src="https://user-images.githubusercontent.com/29667122/87517460-38f8b580-c6c2-11ea-9bfb-a0117f0ee848.png">
 
 ## 7th, Create the `.env` file using `.env.template`
-Update the values of corresponding environment variables or make sure you exported the following [environment variables - tba]():
+Update the values of corresponding environment variables or make sure you exported the following environment variables:
 
 ```
 export FLASK_ENVIRONMENT_CONFIG = <dev-or-test-or-prod>
