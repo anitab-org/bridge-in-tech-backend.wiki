@@ -21,4 +21,5 @@
 * [Meetings Minutes](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit?usp=sharing)
   ##### GSoC students
 * [2020 - Maya Treacy](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy)
+  * [Final Report](https://gist.github.com/mtreacy002/0e6968595f4b0aa6df8538c6c1155642)
 
