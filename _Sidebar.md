@@ -1,5 +1,6 @@
 * [Home](https://github.com/anitab-org/bridge-in-tech-backend/wiki)
 * [About AnitaB.org](https://anitab.org)
+* [About BridgeInTech](https://medium.com/@mtreacy002/bridgeintech-by-anitab-org-85745853865d?source=friends_link&sk=fcb616ef0ac7e1e85ac6b58b513a56ee)
 * [Getting Started](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Getting-Started)
 
 ##### Documentation
