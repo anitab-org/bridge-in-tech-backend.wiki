@@ -35,7 +35,7 @@ You can now closed the psql shell by typing `\q` and hit `enter`.
 ## 4th, Open **pgAdmin4**
 
 * ### Set bit_schema database permissions
-You should see the local_data and when you expand the arrow, you should see the 2 schemas.
+You should see the bit_schema and when you expand the arrow, you should see the 2 schemas.
 
 <img width="154" alt="Screen Shot 2020-06-14 at 9 55 03 pm" src="https://user-images.githubusercontent.com/29667122/84592555-e2f9dd80-ae89-11ea-91b7-322605111961.png">
 
