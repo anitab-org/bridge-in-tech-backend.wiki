@@ -82,7 +82,7 @@ Now when you run the application using `python run.py` from the terminal, you sh
 Update the values of corresponding environment variables or make sure you exported the following environment variables:
 
 ```
-export FLASK_ENVIRONMENT_CONFIG = <dev-or-test-or-prod>
+export FLASK_ENVIRONMENT_CONFIG = <local-or-dev-or-test-or-prod>
 export SECRET_KEY = <your-secret-key>
 export SECURITY_PASSWORD_SALT = <your-security-password-salt>
 export MAIL_DEFAULT_SENDER = <mail-default-sender>
