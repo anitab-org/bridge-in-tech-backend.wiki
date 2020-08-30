@@ -100,8 +100,8 @@ export DB_TYPE=postgresql
 export DB_USERNAME= <db-username>
 export DB_PASSWORD= <db-password>
 export DB_ENDPOINT= <db-endpoint>
-export DB_NAME=bit_schema
-export DB_TEST_NAME=bit_schema_test
+export DB_NAME= <db-name>
+export DB_TEST_NAME= <db-test-name>
 ```
 
 Run the app: `python run.py`
