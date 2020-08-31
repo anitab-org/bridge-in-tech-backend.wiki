@@ -4,9 +4,9 @@ Before you start, you need to have the following installed:
 - [PostgreSQL database](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 - [pgAdmin4](https://www.pgadmin.org)
 
-After you download the above, connect the pgadmin4 to your postgresql local server by following the instruction [here](https://www.enterprisedb.com/postgres-tutorials/connecting-postgresql-using-psql-and-pgadmin)
+After you downloaded the above, connect the pgadmin4 to your postgresql local server by following the instruction [here](https://www.enterprisedb.com/postgres-tutorials/connecting-postgresql-using-psql-and-pgadmin)
 
-If you have these already installed, you are ready to start.
+If you have these already installed and connected, you are ready to start.
 
 ## 1st, Fork, Clone and Remote
 1. Follow the instruction on the [Fork, Clone, and Remote](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Fork,-Clone-&-Remote) page for this step.
