@@ -57,7 +57,7 @@ Your **bit_schema_test** database should look like this screenshot now.
 
 ## 6th, Modify search path to include the new schema bitschema
 
-To make sure the second schema bitschema is discoverable, set the search_path to bitschema and public from the terminal. The steps are as followed:
+To make sure the second schema bitschema is discoverable, set the search_path to bitschema and public from the terminal (NOT from the psql shell, so make sure you have exited the shell). The steps are as followed:
 1. Run the command below to make sure we have 2 schemas already in the database
 > $ psql -c '\dn;' -U postgres -d bit_schema
 
