@@ -95,17 +95,28 @@ export MOCK_EMAIL = <True-or-False>
 export FLASK_APP=run.py
 ```
 
-If you're testing any environment other than "local", then you have to also set these other variables:
+NOTE: If you are on a Windows or Linux OS, you must do the following steps to allow connection to your local postgresql database:
+* Go to `config.py` 
+* Under `LocalConfig`, uncomment line 88 and comment-out line 86
 
+<img width="593" alt="Screen Shot 2020-09-06 at 11 28 10 pm" src="https://user-images.githubusercontent.com/29667122/92327170-233cb680-f09b-11ea-919d-629ab3c003c5.png">
+
+* Add your db credentials as per the following
 ```
 export DB_TYPE=postgresql
 export DB_USERNAME= <db-username>
 export DB_PASSWORD= <db-password>
-export DB_ENDPOINT= <db-endpoint>
-export DB_NAME= <db-name>
-export DB_TEST_NAME= <db-test-name>
+export DB_ENDPOINT= localhost:5432
+export DB_NAME= bit_schema
 ```
 
+**Important:** 
+* Depending on your OS, you can use DB_TYPE from the following options:
+    * postgresql 
+    * postgres
+    * postgresql+psycopg2
+    * postgres+psycopg2
+ 
 Run the app: `python run.py`
 
 Navigate to `http://localhost:5000` in your browser
