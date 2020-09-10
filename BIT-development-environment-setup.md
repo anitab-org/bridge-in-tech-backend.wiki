@@ -111,7 +111,7 @@ export DB_NAME= bit_schema
 ```
 
 **Important:** 
-* Depending on your OS, you can use DB_TYPE from the following options:
+1. Depending on your OS, you can use DB_TYPE from the following options:
     * postgresql 
     * postgres
     * postgresql+psycopg2
@@ -122,6 +122,15 @@ Run the app: `python run.py`
 Navigate to `http://localhost:5000` in your browser
 
 When you are done using the app, deactivate the virtual environment: `deactivate`
+
+2. If you are writing test cases for the app features, if you are on Linux or Windows OS, you also need to do the following extra steps to make sure the app can access your local test database:
+* add one extra line below to the .env
+> export DB_TEST_NAME= bit_schema_test
+* uncomment line 104 under the `TestingConfig` section in `config.py` and comment out line 102
+
+<img width="635" alt="Screen Shot 2020-09-10 at 7 28 34 pm" src="https://user-images.githubusercontent.com/29667122/92712036-7913a600-f39c-11ea-9c57-0cb831476566.png">
+
+
 
 ## 8th, Run unittest
 To run the unitests run the following command in the terminal (while the virtual environment is activated):
