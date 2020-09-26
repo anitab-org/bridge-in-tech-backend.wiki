@@ -101,7 +101,7 @@ NOTE: If you are on a Windows or Linux OS, you must do the following steps to al
 
 <img width="593" alt="Screen Shot 2020-09-06 at 11 28 10 pm" src="https://user-images.githubusercontent.com/29667122/92327170-233cb680-f09b-11ea-919d-629ab3c003c5.png">
 
-* Add your db credentials as per the following
+* Then go back to your .env file and add your db credentials as per the following
 ```
 export DB_TYPE=postgresql
 export DB_USERNAME= <db-username>
