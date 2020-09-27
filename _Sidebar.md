@@ -5,7 +5,7 @@
 
 ##### Documentation
 * Development
-  * [BIT backend development environment setup instructions](https://github.com/anitab-org/bridge-in-tech-backend/wiki/BIT-development-environment-setup)
+  * [BIT backend development environment setup instructions](https://github.com/anitab-org/bridge-in-tech-backend/blob/develop/.github/ENV_SETUP_INSTRUCTION.md)
   * [BIT Heroku Swagger UI server](https://bridgeintech-bit-heroku-psql.herokuapp.com)(NOTE: [NOT WORKING DUE TO EXTERNAL ISSUE](https://medium.com/anitab-org-open-source/why-you-cant-use-heroku-free-dynos-in-multiple-servers-dependent-application-fa1cdd9e9e07?source=friends_link&sk=281bb76050f052c03c6772e9be275f67))
 * Work-In-Progress
   * [Community Bonding - Proposal Review](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit)
