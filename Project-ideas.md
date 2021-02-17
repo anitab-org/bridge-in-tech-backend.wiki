@@ -49,13 +49,13 @@ Backend API at https://bridgeintech-bit-heroku-psql.herokuapp.com/
 ## Development Environment
 #### Backend Development Environment
 
-Technologies Used: Python
-Difficulty: Novice to Intermediate
+* Technologies Used: Python
+* Difficulty: Novice to Intermediate
 
 #### Web Development Environment
 
-Technologies Used: HTML, CSS, JavaScript, React
-Difficulty: Novice to Intermediate
+* Technologies Used: HTML, CSS, JavaScript, React
+* Difficulty: Novice to Intermediate
 
 ## Communicate with Us on Zulip!
 If you have an idea of how to improve Bridge In Tech, drop us a message on the #bridge-in-tech stream to discuss it :)
