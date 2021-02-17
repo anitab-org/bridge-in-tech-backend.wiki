@@ -39,9 +39,9 @@ Backend API at https://bridgeintech-bit-heroku-psql.herokuapp.com/
 ### Frontend Only
 | Idea | Description |
 | ---- | ----------- |
-| User's portfolio page | Allow user to view a porfolio page (their own and other's) to see an overview of their/other's activities in BIT (programs involved, feedback from mentors/mentees, etc). |
+| User's portfolio page | Allow user to view a porfolio page (their own and other's) and see an overview of their/other's activities in BIT (programs involved, feedback from mentors/mentees, etc). |
 | Implement redesign of the app | Implement redesign of the app to have a consistent design across screens and follow AnitaB.org branding styles |
-| Organization representative Dashboard | Allow user who is a representative of an organization to see an overview of the activities relevant to the programs their organization is offering. |
+| Organization Dashboard | Allow user who is a representative of an organization see an overview of the activities relevant to the programs their organization is offering. |
 | Program's progress page | Allow user to see the progress of the program (ratio to completion, task/s status, etc) |
 | ... | ... |
 
