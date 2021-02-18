@@ -35,7 +35,7 @@ Backend API at https://bridgeintech-bit-heroku-psql.herokuapp.com/
 | Idea | Description | Difficulty |
 | ---- | ----------- | ---------- |
 | Mentorship System and BridgeInTech code integration | Ensure BridgeInTech and Mentorship System can be fully integrated by applying BridgeInTech's Mentorship System related code base on the Mentorship System repository without breaking the existing features on both applications. | Medium |
-| Add another representative to organization | Allow an Organization representative to add another user to become the organization representative to help manage programs |
+| Add another representative to organization | Allow an Organization representative to add another user to become the organization representative to help manage programs | Medium |
 | ... |	... | ... |
 
 ### Frontend Only
