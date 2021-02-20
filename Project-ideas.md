@@ -29,6 +29,7 @@ Backend API at https://bridgeintech-bit-heroku-psql.herokuapp.com/
 | Notifications | Define settings configuration for types and frequency of notifications the user receives / Different types of notifications: Push Notifications; Email and in-app notifications screen; |
 | Apply to a program | Allow a user to apply to a program offered by an organization |
 | Send Request to a mentor or mentee | Allow organization to request a mentor or mentee to work on their program |
+| Alternative solution to keeping user token as Cookies | Currently on both backend and frontend, user token is saved as a cookie. As this may raise a security issue, a better solution to deal with user authentication is needed. |
 | ... | ... | ... |
 
 ### Backend Only
