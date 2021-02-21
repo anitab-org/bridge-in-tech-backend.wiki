@@ -12,7 +12,9 @@
   * [Technical Discussions](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit)
   * [Weekly Scrum Progress Updates](https://docs.google.com/document/d/1GFeYF7LQV7gG0Cu0lE6Yuit0FVhuUxV-B6c1jBxbro8/edit#heading=h.urum71w6ib58)
   * [Roadmap to production](https://docs.google.com/document/d/1LfB3fSk6Thqwz1_g5foJKnTHDIkxHH69OOsKUTFsUHY/edit?usp=sharing)
-* [Meetings Minutes](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit?usp=sharing)
+* Meeting minutes
+  * [GSoC20 Meetings Minutes](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit?usp=sharing)
+  * [BIT Open Session Minutes](https://docs.google.com/document/d/1vMmLOC8txyOZdNfdFh6keB5rw7uEbL1F6dS_JdcnD0g/edit#)
 * [Project ideas](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Project-ideas)
   ##### GSoC students
 * [2020 - Maya Treacy](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy)
