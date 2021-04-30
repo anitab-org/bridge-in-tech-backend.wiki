@@ -15,6 +15,8 @@
 * Meeting minutes
   * [GSoC20 Meetings Minutes](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit?usp=sharing)
   * [BIT Open Session Minutes](https://docs.google.com/document/d/1vMmLOC8txyOZdNfdFh6keB5rw7uEbL1F6dS_JdcnD0g/edit#)
+* Outreach/Research topics
+    * [Assessing security concern](https://docs.google.com/document/d/1y1Q96fnIQcBWFQnCqbL3ijxGly7NdRoX1MPHaGFuvvo/edit?usp=sharing)
 * [Project ideas](https://github.com/anitab-org/bridge-in-tech-backend/wiki/Project-ideas)
   ##### GSoC students
 * [2020 - Maya Treacy](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy)
